@@ -12,9 +12,21 @@ author_profile: true
 
 A public learning log from a naive Year 2 computer science student.
 
----
+## Projects
 
-## Machine Learning
+### [EdgeHealth-ML](https://github.com/WuJinjun-cmd/EdgeHealth-ML)
+On-device multimodal human activity recognition — dual-branch Vision+IMU fusion (MobileNetV3-Small + 1D-CNN), INT8 quantization + ONNX deployment, **87.6%** test accuracy on UCI HAR.
+
+### [Stellar Classification — Kaggle S6E6](/files/Stellar-Classification.ipynb)
+Galaxy / star / quasar classification — from classical baselines (decision stump, KNN, K-means, gradient-boosted trees) to deep models (MLP / RNN / LSTM / Transformer / GAN) + weighted ensemble, **96.3% balanced accuracy**.
+
+### [Future Prediction System](https://github.com/WuJinjun-cmd/Future-prediction-system)
+A fortune-telling toy · [Live demo](https://wujinjun-cmd.github.io/Future-prediction-system/)
+
+## Learning Log
+
+<details markdown="1">
+<summary><strong>Machine Learning</strong></summary>
 
 - Perceptron and multilayer perceptron (MLP)
 - Backpropagation
@@ -35,9 +47,10 @@ A public learning log from a naive Year 2 computer science student.
 - Convex optimization
 - Concentration inequalities
 
----
+</details>
 
-## Data Structures and Algorithms
+<details markdown="1">
+<summary><strong>Data Structures and Algorithms</strong></summary>
 
 - Arrays and linked lists
 - Stacks and queues
@@ -68,9 +81,10 @@ A public learning log from a naive Year 2 computer science student.
 - Randomized algorithms
 - Approximation algorithms
 
----
+</details>
 
-## Analysis
+<details markdown="1">
+<summary><strong>Analysis</strong></summary>
 
 - Real numbers and completeness
 - Sequences and limits
@@ -84,9 +98,13 @@ A public learning log from a naive Year 2 computer science student.
 - Measure-theoretic probability
 - Functional analysis
 
----
+</details>
 
-## Misc
+## Notes
+
+Self-authored LaTeX course notes — see the [Courses](/courses/) page.
+
+## Personal
 
 <div style="font-style:italic; display:flex; flex-wrap:wrap; column-gap:3em; row-gap:1.5em; align-items:flex-start;">
   <div>我的少年心气<br>已经腐烂在过去，<br>而如今的我<br>只是一具平庸的躯壳。</div>
@@ -94,8 +112,5 @@ A public learning log from a naive Year 2 computer science student.
 </div>
 <div style="text-align:right; font-style:italic; margin-top:0.3em;">——2026.11.27</div>
 
-- [EdgeHealth-ML](https://github.com/WuJinjun-cmd/EdgeHealth-ML): on-device multimodal human activity recognition
-- [Stellar Classification notebook](/files/Stellar-Classification.ipynb): Kaggle S6E6 — classical baselines to deep models (MLP / RNN / LSTM / Transformer / GAN) + ensembling, 96.3% balanced accuracy
-- [Future Prediction System](https://github.com/WuJinjun-cmd/Future-prediction-system): a fortune-telling toy
 - Claude Code skills: [schedule-skill](https://github.com/WuJinjun-cmd/schedule-skill), [skill-writer-skill](https://github.com/WuJinjun-cmd/skill-writer-skill), [emotion-value-skill](https://github.com/WuJinjun-cmd/emotion-value-skill)
 - Reference forks: [vit-pytorch](https://github.com/WuJinjun-cmd/vit-pytorch), [Pytorch-VAE-tutorial](https://github.com/WuJinjun-cmd/Pytorch-VAE-tutorial)

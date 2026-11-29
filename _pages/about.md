@@ -33,7 +33,13 @@ My current research and study interests are discrete structures (probability the
 <span class="research-tag">Graph</span>
 <span class="research-tag">Probability</span>
 
-<span style="font-weight:bold; margin-right:10px;">Download CV</span> <a href="/files/CV-EN.pdf" style="display:inline-block; border:1.5px solid var(--global-text-color,#333); border-radius:4px; padding:4px 14px; font-weight:bold; font-size:0.9em; color:inherit; text-decoration:none; margin-right:6px;">EN</a> <a href="/files/CV-CN.pdf" style="display:inline-block; border:1.5px solid var(--global-text-color,#333); border-radius:4px; padding:4px 14px; font-weight:bold; font-size:0.9em; color:inherit; text-decoration:none;">中</a>
+<div style="display:flex; justify-content:space-between; align-items:center; gap:1.5em; flex-wrap:wrap;">
+  <span><span style="font-weight:bold; margin-right:10px;">Download CV</span> <a href="/files/CV-EN.pdf" style="display:inline-block; border:1.5px solid var(--global-text-color,#333); border-radius:4px; padding:4px 14px; font-weight:bold; font-size:0.9em; color:inherit; text-decoration:none; margin-right:6px;">EN</a> <a href="/files/CV-CN.pdf" style="display:inline-block; border:1.5px solid var(--global-text-color,#333); border-radius:4px; padding:4px 14px; font-weight:bold; font-size:0.9em; color:inherit; text-decoration:none;">中</a></span>
+  <div style="text-align:center;">
+    <img src="/images/capybara.png" alt="capybara" style="max-width:150px; width:100%; display:block;">
+    <div style="font-size:0.85em; margin-top:3px;">A stress-free capybara</div>
+  </div>
+</div>
 
 ## Education
 
