@@ -20,6 +20,9 @@ On-device multimodal human activity recognition — dual-branch Vision+IMU fusio
 ### [Stellar Classification — Kaggle S6E6](/files/Stellar-Classification.ipynb)
 Galaxy / star / quasar classification — from classical baselines (decision stump, KNN, K-means, gradient-boosted trees) to deep models (MLP / RNN / LSTM / Transformer / GAN) + weighted ensemble, **96.3% balanced accuracy**.
 
+### [Predicting Credit Card Fraud — Kaggle S6E11](/files/Credit-Card-Fraud-S6E11.ipynb)
+Credit card fraud detection (ROC-AUC) — from decision stump and logistic regression (from scratch) to shallow gradient-boosted trees (LightGBM / XGBoost / CatBoost) and an MLP (PyTorch), combined by rank-based weighted ensemble, **~0.951 OOF AUC**.
+
 ### [Future Prediction System](https://github.com/WuJinjun-cmd/Future-prediction-system)
 A fortune-telling toy · [Live demo](https://wujinjun-cmd.github.io/Future-prediction-system/)
 
