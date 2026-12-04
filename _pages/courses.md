@@ -132,7 +132,7 @@ Courses taken at HKUST, sourced from unofficial transcript.
     <td style="border:none; padding:0.25em 0 0.25em 12px; vertical-align:top; text-align:right; white-space:nowrap;">3.0 credits</td>
   </tr>
   <tr>
-    <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>PHYS1114</strong></td>
+    <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong><a href="/files/PHYS1112-1114-notes.pdf" style="text-decoration:none; color:inherit;">PHYS1114</a></strong></td>
     <td style="border:none; padding:0.25em 0; vertical-align:top;">General Physics II</td>
     <td style="border:none; padding:0.25em 0 0.25em 12px; vertical-align:top; text-align:right; white-space:nowrap;">3.0 credits</td>
   </tr>
@@ -182,7 +182,7 @@ Courses taken at HKUST, sourced from unofficial transcript.
     <td style="border:none; padding:0.25em 0 0.25em 12px; vertical-align:top; text-align:right; white-space:nowrap;">3.0 credits</td>
   </tr>
   <tr>
-    <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>PHYS1112</strong></td>
+    <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong><a href="/files/PHYS1112-1114-notes.pdf" style="text-decoration:none; color:inherit;">PHYS1112</a></strong></td>
     <td style="border:none; padding:0.25em 0; vertical-align:top;">General Physics I with Calculus</td>
     <td style="border:none; padding:0.25em 0 0.25em 12px; vertical-align:top; text-align:right; white-space:nowrap;">3.0 credits</td>
   </tr>

@@ -132,7 +132,7 @@ author_profile: true
     <td style="border:none; padding:0.25em 0 0.25em 12px; vertical-align:top; text-align:right; white-space:nowrap;">3.0 学分</td>
   </tr>
   <tr>
-    <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>PHYS1114</strong></td>
+    <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong><a href="/files/PHYS1112-1114-notes.pdf" style="text-decoration:none; color:inherit;">PHYS1114</a></strong></td>
     <td style="border:none; padding:0.25em 0; vertical-align:top;">普通物理 II</td>
     <td style="border:none; padding:0.25em 0 0.25em 12px; vertical-align:top; text-align:right; white-space:nowrap;">3.0 学分</td>
   </tr>
@@ -182,7 +182,7 @@ author_profile: true
     <td style="border:none; padding:0.25em 0 0.25em 12px; vertical-align:top; text-align:right; white-space:nowrap;">3.0 学分</td>
   </tr>
   <tr>
-    <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>PHYS1112</strong></td>
+    <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong><a href="/files/PHYS1112-1114-notes.pdf" style="text-decoration:none; color:inherit;">PHYS1112</a></strong></td>
     <td style="border:none; padding:0.25em 0; vertical-align:top;">普通物理 I，含微积分</td>
     <td style="border:none; padding:0.25em 0 0.25em 12px; vertical-align:top; text-align:right; white-space:nowrap;">3.0 学分</td>
   </tr>
