@@ -92,6 +92,13 @@ GPA: **3.99/4.3**（HKUST 前 2%）
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">A</td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">2026 春季</td>
       </tr>
+      <tr>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>MATH2411</strong></td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">应用统计学</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">94.6</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">A+</td>
+        <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">2026 秋季</td>
+      </tr>
     </table>
   </div>
 </details>
