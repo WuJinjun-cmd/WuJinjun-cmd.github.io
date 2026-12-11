@@ -118,7 +118,6 @@ Major CGPA: **4.195/4.3**
 **Data Preprocessing & Visualization:** NumPy, Pandas, Matplotlib  
 **Operating System:** Linux  
 **Typesetting:** LaTeX  
-**Productivity:** Claude Code, Codex, Trae  
 **Languages:** Mandarin (native), English (IELTS 7.0)
 
 ## Experience
