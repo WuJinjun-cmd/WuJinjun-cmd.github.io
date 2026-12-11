@@ -56,50 +56,50 @@ Major CGPA: **4.195/4.3**
       <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>COMP1023</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">Introduction to Python Programming</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">95.20</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">A+</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">95.2</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A+</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">Fall 2025</td>
       </tr>
       <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>COMP2011</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">Programming with C++</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">95.14</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">A+</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A+</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">Spring 2026</td>
       </tr>
       <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>COMP2211</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">Introduction to Artificial Intelligence</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">91.31</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">A+</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A+</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">Spring 2026</td>
       </tr>
       <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>COMP2711</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">Discrete Mathematical Tools for Computer Science</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">93.0</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">A</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">93</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">Spring 2026</td>
       </tr>
       <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>MATH1013</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">Calculus I</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">93.68</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">A+</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A+</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">Fall 2025</td>
       </tr>
       <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>MATH1014</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">Calculus II</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">92.45</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">A</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">Spring 2026</td>
       </tr>
       <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>MATH2411</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">Applied Statistics</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">94.6</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">—</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>—</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">Fall 2026</td>
       </tr>
     </table>

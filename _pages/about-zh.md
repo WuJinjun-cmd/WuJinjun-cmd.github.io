@@ -53,50 +53,50 @@ GPA: **3.99/4.3**（HKUST 前 2%）
       <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>COMP1023</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">Python 程序设计</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">95.20</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">A+</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">95.2</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A+</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">2025 秋季</td>
       </tr>
       <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>COMP2011</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">C++ 程序设计</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">95.14</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">A+</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A+</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">2026 春季</td>
       </tr>
       <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>COMP2211</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">人工智能导论</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">91.31</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">A+</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A+</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">2026 春季</td>
       </tr>
       <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>COMP2711</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">离散数学</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">93.0</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">A</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">93</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">2026 春季</td>
       </tr>
       <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>MATH1013</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">微积分 I</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">93.68</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">A+</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A+</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">2025 秋季</td>
       </tr>
       <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>MATH1014</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">微积分 II</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">92.45</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">A</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">2026 春季</td>
       </tr>
       <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>MATH2411</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">应用统计学</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">94.6</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">—</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>—</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">2026 秋季</td>
       </tr>
     </table>
