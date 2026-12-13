@@ -10,6 +10,27 @@ author_profile: true
 
 我目前的研究和学习兴趣为概率、图论与机器学习理论。
 
+<div style="margin:0.6em 0;">
+  <span style="font-weight:bold;">距离 12.19 15:00 还有</span>：<span id="countdown" style="font-variant-numeric:tabular-nums;">—</span>
+</div>
+<script>
+(function () {
+  var target = new Date('2026-12-19T15:00:00+08:00').getTime();
+  var el = document.getElementById('countdown');
+  function pad(n) { return n < 10 ? '0' + n : n; }
+  function tick() {
+    var diff = target - Date.now();
+    if (diff <= 0) { el.textContent = '已结束'; return; }
+    var h = Math.floor(diff / 3600000);
+    var m = Math.floor(diff % 3600000 / 60000);
+    var s = Math.floor(diff % 60000 / 1000);
+    el.textContent = h + ':' + pad(m) + ':' + pad(s);
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
+
 <style>
   .research-tag {
     display: inline-block;
