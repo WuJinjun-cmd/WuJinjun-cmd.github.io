@@ -53,15 +53,21 @@ Courses taken at HKUST, sourced from unofficial transcript.
   </tr>
 </table>
 
-## 2026-27 Fall <span style="background:#5bc0de; color:#fff; padding:2px 8px; border-radius:4px; font-size:0.65em; vertical-align:middle;">最痛苦的一学期 · the most painful semester</span> <span style="font-size:0.75em; font-weight:normal;">Countdown to 12.19 15:00：<span id="countdown-fall" style="font-variant-numeric:tabular-nums;">—</span></span>
+## 2026-27 Fall <span id="fall-badge" style="background:#dc3545; color:#fff; padding:2px 8px; border-radius:4px; font-size:0.65em; vertical-align:middle;">Almost Done</span> <span style="font-size:0.75em; font-weight:normal;">Countdown to 12.19 15:00：<span id="countdown-fall" style="font-variant-numeric:tabular-nums;">—</span></span>
 <script>
 (function () {
   var target = new Date('2026-12-19T15:00:00+08:00').getTime();
   var el = document.getElementById('countdown-fall');
+  var badge = document.getElementById('fall-badge');
   function pad(n) { return n < 10 ? '0' + n : n; }
   function tick() {
     var diff = target - Date.now();
-    if (diff <= 0) { el.textContent = 'ended'; return; }
+    if (diff <= 0) {
+      el.textContent = '0:00:00';
+      badge.textContent = 'Completed!';
+      badge.style.background = '#28a745';
+      return;
+    }
     var h = Math.floor(diff / 3600000);
     var m = Math.floor(diff % 3600000 / 60000);
     var s = Math.floor(diff % 60000 / 1000);

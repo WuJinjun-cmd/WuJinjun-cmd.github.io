@@ -30,3 +30,7 @@ package-lock.json
 
 # Ignore personal planning notes
 科研联系行动计划.md
+
+# Ignore capybara extraction script and input image
+scripts/capybara_input.jpg
+scripts/extract_capybara.py
