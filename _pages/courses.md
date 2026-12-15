@@ -53,11 +53,7 @@ Courses taken at HKUST, sourced from unofficial transcript.
   </tr>
 </table>
 
-## 2026-27 Fall <span style="background:#5bc0de; color:#fff; padding:2px 8px; border-radius:4px; font-size:0.65em; vertical-align:middle;">In Progress</span>
-
-<div style="margin:0.2em 0 0.6em;">
-  最痛苦的一学期 · Countdown to 12.19 15:00：<span id="countdown-fall" style="font-variant-numeric:tabular-nums;">—</span>
-</div>
+## 2026-27 Fall <span style="background:#5bc0de; color:#fff; padding:2px 8px; border-radius:4px; font-size:0.65em; vertical-align:middle;">最痛苦的一学期 · the most painful semester</span> <span style="font-size:0.75em; font-weight:normal;">Countdown to 12.19 15:00：<span id="countdown-fall" style="font-variant-numeric:tabular-nums;">—</span></span>
 <script>
 (function () {
   var target = new Date('2026-12-19T15:00:00+08:00').getTime();
