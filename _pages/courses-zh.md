@@ -54,7 +54,6 @@ author_profile: true
 </table>
 
 ## 2026-27 秋学期 <span id="fall-badge" style="background:#dc3545; color:#fff; padding:2px 8px; border-radius:4px; font-size:0.65em; vertical-align:middle;">即将完成</span>
-
 <div style="margin:0.3em 0;">距离 12.19 15:00 还有：<span id="countdown-fall" style="font-variant-numeric:tabular-nums;">—</span></div>
 <script>
 (function () {

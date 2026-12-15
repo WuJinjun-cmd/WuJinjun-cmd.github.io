@@ -54,7 +54,6 @@ Courses taken at HKUST, sourced from unofficial transcript.
 </table>
 
 ## 2026-27 Fall <span id="fall-badge" style="background:#dc3545; color:#fff; padding:2px 8px; border-radius:4px; font-size:0.65em; vertical-align:middle;">Almost Done</span>
-
 <div style="margin:0.3em 0;">Countdown to 12.19 15:00：<span id="countdown-fall" style="font-variant-numeric:tabular-nums;">—</span></div>
 <script>
 (function () {
