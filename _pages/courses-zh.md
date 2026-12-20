@@ -32,8 +32,8 @@ author_profile: true
     <td style="border:none; padding:0.167em 0 0.167em 12px; vertical-align:top; text-align:right; white-space:nowrap;">0.0 学分</td>
   </tr>
   <tr>
-    <td style="border:none; padding:0.167em 12px 0.167em 0; vertical-align:top; white-space:nowrap;"><strong>ELEC1010</strong></td>
-    <td style="border:none; padding:0.167em 0; vertical-align:top;">电子与信息技术</td>
+    <td style="border:none; padding:0.167em 12px 0.167em 0; vertical-align:top; white-space:nowrap;"><strong>PHYS2124</strong></td>
+    <td style="border:none; padding:0.167em 0; vertical-align:top;">数学物理方法 I</td>
     <td style="border:none; padding:0.167em 0 0.167em 12px; vertical-align:top; text-align:right; white-space:nowrap;">3.0 学分</td>
   </tr>
   <tr>

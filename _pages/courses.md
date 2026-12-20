@@ -32,8 +32,8 @@ Courses taken at HKUST, sourced from unofficial transcript.
     <td style="border:none; padding:0.167em 0 0.167em 12px; vertical-align:top; text-align:right; white-space:nowrap;">0.0 credits</td>
   </tr>
   <tr>
-    <td style="border:none; padding:0.167em 12px 0.167em 0; vertical-align:top; white-space:nowrap;"><strong>ELEC1010</strong></td>
-    <td style="border:none; padding:0.167em 0; vertical-align:top;">Electronic and Information Technology</td>
+    <td style="border:none; padding:0.167em 12px 0.167em 0; vertical-align:top; white-space:nowrap;"><strong>PHYS2124</strong></td>
+    <td style="border:none; padding:0.167em 0; vertical-align:top;">Mathematical Methods in Physics I</td>
     <td style="border:none; padding:0.167em 0 0.167em 12px; vertical-align:top; text-align:right; white-space:nowrap;">3.0 credits</td>
   </tr>
   <tr>
