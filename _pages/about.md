@@ -199,6 +199,24 @@ Major CGPA: **4.195/4.3**
   </div>
 </details>
 
+### Kaggle Competition: Predicting Credit Card Fraud
+*November 2026*
+**Tools:** Python, PyTorch, Scikit-Learn, LightGBM, XGBoost, CatBoost
+
+- Participated in Kaggle's credit card fraud detection challenge (Playground Series S6E11), whose metric is ROC-AUC. Built a pipeline from decision stump and logistic regression (from scratch) to shallow gradient-boosted trees and an MLP, combined by rank-based weighted ensemble.
+- Reached **~0.951 OOF AUC**. Notebook: [Credit-Card-Fraud-S6E11.ipynb](/files/Credit-Card-Fraud-S6E11.ipynb)
+
+### Future Prediction System
+**Tools:** HTML, CSS, JavaScript
+
+A fortune-telling system that predicts whether your future is bright or bleak. [Live demo](https://wujinjun-cmd.github.io/Future-prediction-system/)
+
+### COMP3511 PA: Myshell — Simplified Linux Shell
+*September 2026*
+**Tools:** C, POSIX
+
+- Implemented a simplified Linux shell with fork-exec command execution, I/O redirection, multi-stage pipelines, and builtin commands, passing all public and hidden test cases.
+
 ### [Agent Breaker](https://play.lakera.ai/) — Lakera
 *July 2026*  
 **Score: 1787 · Leaderboard: top 200 (top 2%)**

@@ -26,6 +26,15 @@ Credit card fraud detection (ROC-AUC) — from decision stump and logistic regre
 ### [Future Prediction System](https://github.com/WuJinjun-cmd/Future-prediction-system)
 A fortune-telling toy · [Live demo](https://wujinjun-cmd.github.io/Future-prediction-system/)
 
+### Myshell — Simplified Linux Shell
+A C/POSIX shell with fork-exec engine, I/O redirection, and multi-stage pipelines.
+
+### [Agent Breaker](https://play.lakera.ai/) — Lakera
+GenAI security competition — prompt injection attacks to hack real-world AI agents, **1787 points · top 200 (top 2%)**.
+
+### Skill Writer Skill
+A Claude Code skill to help write other skills — meta-tooling for skill authoring workflows.
+
 ## Learning Log
 
 <details markdown="1">

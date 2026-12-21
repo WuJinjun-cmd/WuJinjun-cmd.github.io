@@ -26,6 +26,15 @@ author_profile: true
 ### [Future Prediction System](https://github.com/WuJinjun-cmd/Future-prediction-system)
 一个算命小玩具 · [在线演示](https://wujinjun-cmd.github.io/Future-prediction-system/)
 
+### Myshell — 简化版 Linux Shell
+一个 C/POSIX shell，实现 fork-exec 执行、I/O 重定向与多阶段管道。
+
+### [Agent Breaker](https://play.lakera.ai/) — Lakera
+GenAI 安全竞赛 —— 通过 prompt injection 攻击黑掉真实世界的 AI 智能体，**1787 分 · 前 200（前 2%）**。
+
+### Skill Writer Skill
+一个用于编写其他 Claude Code 技能的元工具。
+
 ## 学习日志
 
 <details markdown="1">

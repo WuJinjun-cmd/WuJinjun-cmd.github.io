@@ -196,6 +196,18 @@ GPA: **3.99/4.3**（HKUST 前 2%）
   </div>
 </details>
 
+### Kaggle 竞赛: 信用卡欺诈检测
+*2026年11月*
+**工具:** Python, PyTorch, Scikit-Learn, LightGBM, XGBoost, CatBoost
+
+- 参加 Kaggle 信用卡欺诈检测竞赛（Playground Series S6E11），官方指标为 ROC-AUC。构建了从决策桩、手写逻辑回归到浅层梯度提升树和 MLP 的完整流程，并用秩加权集成融合各模型
+- 最终达到 **~0.951 OOF AUC**。Notebook：[Credit-Card-Fraud-S6E11.ipynb](/files/Credit-Card-Fraud-S6E11.ipynb)
+
+### Future Prediction System
+**工具:** HTML, CSS, JavaScript
+
+一个预测你未来光明还是黯淡的算命系统。[在线演示](https://wujinjun-cmd.github.io/Future-prediction-system/)
+
 ### COMP3511 编程作业: Myshell — 简化版 Linux Shell
 *2026年9月*  
 **工具:** C, POSIX
