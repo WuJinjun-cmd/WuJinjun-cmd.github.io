@@ -4,7 +4,6 @@ title: "课程"
 author_profile: true
 ---
 
-<div style="float:right; margin-top:-2.8em; margin-bottom:0.5em;"><a href="/courses/" style="display:inline-block; border:1.5px solid var(--global-text-color,#333); border-radius:4px; padding:4px 12px; font-weight:bold; font-size:0.9em; color:inherit; text-decoration:none;">EN</a></div>
 
 在香港科技大学修读的课程，信息来源于非官方成绩单。
 
