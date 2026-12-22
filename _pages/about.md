@@ -88,6 +88,13 @@ Major CGPA: **4.195/4.3**
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">Spring 2026</td>
       </tr>
       <tr>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>COMP2012</strong></td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">Object-Oriented Programming and Data Structures</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">81.9</td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>—</strong></td>
+        <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">Fall 2026</td>
+      </tr>
+      <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>COMP2211</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">Introduction to Artificial Intelligence</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">91.31</td>

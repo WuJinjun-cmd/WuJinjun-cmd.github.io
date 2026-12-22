@@ -89,7 +89,7 @@ GPA: **3.99/4.3**（HKUST 前 2%）
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">面向对象程序设计与数据结构</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">81.9</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>—</strong></td>
-        <td style="border:none; padding:0; vertical-align:top; text-align:right; white-space:nowrap;">2026 秋季</td>
+        <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">2026 秋季</td>
       </tr>
       <tr>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>COMP2211</strong></td>
