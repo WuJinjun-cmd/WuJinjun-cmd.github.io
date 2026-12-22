@@ -13,6 +13,13 @@ author_profile: true
 
 ## Teaching Services
 
+### IELTS Teaching Assistant — QULEDA
+*July 2026 – August 2026*
+
+- Responsible for grading student assignments and providing detailed feedback
+- Conducted one-on-one oral English tutoring sessions
+- Produced listening comprehension audio materials
+
 ### COMP2011: Programming with C++ — Undergraduate Teaching Assistant (UGTA)
 *Winter 2027*
 

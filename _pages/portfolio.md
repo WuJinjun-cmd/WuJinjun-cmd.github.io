@@ -10,7 +10,7 @@ author_profile: true
   }
 </style>
 
-A public learning log from a naive Year 2 computer science student.
+A public learning log from a naive Year 2 computer science student. My current research and study interests are discrete structures (probability theory, graph theory) and machine learning theory.
 
 ## Projects
 
@@ -111,6 +111,20 @@ A Claude Code skill to help write other skills — meta-tooling for skill author
 - Functional analysis
 
 </details>
+
+## Skills
+
+- **Programming:** Python, C++, C
+- **Machine Learning & Deep Learning Frameworks:** Scikit-Learn, Keras, PyTorch
+- **Data Preprocessing & Visualization:** NumPy, Pandas, Matplotlib
+- **Operating System:** Linux
+- **Typesetting:** LaTeX
+- **Languages:** Mandarin (native), English (IELTS 7.0)
+
+## Honors & Awards
+
+- **SENG Dean's List**, HKUST — 2025-26 Fall, 2025-26 Spring
+- **University's Scholarship Scheme** for Continuing Undergraduate Students (HKD 40,000, 2026)
 
 ## Notes
 
