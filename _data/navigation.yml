@@ -6,13 +6,17 @@
 
 main:
   - title: "Courses"
+    title_zh: "课程"
     url: /courses/
 
   - title: "Services"
+    title_zh: "服务"
     url: /services/
 
   - title: "Portfolio"
+    title_zh: "作品集"
     url: /portfolio/
 
   - title: "Miscellaneous"
+    title_zh: "其他"
     url: /misc/

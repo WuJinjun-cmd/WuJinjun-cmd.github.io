@@ -10,7 +10,7 @@
         <button><span class="navicon"></span></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' or page.url == '/zh/' %}selected{% endif %}">
-            <a href="{% if is_zh %}{{ '/zh/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{{ site.title }}</a>
+            <a href="{% if is_zh %}{{ '/zh/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{% if is_zh %}吴金骏{% else %}{{ site.title }}{% endif %}</a>
           </li>
           {% for link in site.data.navigation.main %}
             {% if link.url contains 'http' %}
@@ -23,7 +23,7 @@
               {% endif %}
             {% endif %}
             <li class="masthead__menu-item {% if page.url contains link.url and link.url != '/' %}selected{% endif %}">
-            <a href="{{ link_href }}">{{ link.title }}</a>
+            <a href="{{ link_href }}">{% if is_zh and link.title_zh %}{{ link.title_zh }}{% else %}{{ link.title }}{% endif %}</a>
             </li>
           {% endfor %}
           <li class="masthead__menu-item masthead__menu-item--lg">
