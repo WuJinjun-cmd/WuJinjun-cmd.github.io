@@ -24,12 +24,18 @@ author:
   # Biographic information
   avatar           : "profile.jpg"
   name             : "吴金骏 (WU, Jinjun)"
+  name_zh          : "吴金骏"
   pronouns         : # example: "she/her"
   bio              : |-
     HKUST Year 2 Undergraduate
     B.Eng in Computer Science
+  bio_zh           : |-
+    香港科技大学 大二本科生
+    计算机科学（工学学士）
   location         : "Hong Kong"
+  location_zh      : "香港"
   employer         : "HKUST"
+  employer_zh      : "香港科技大学"
   uri              : # URL
   email            : "jwufa@connect.ust.hk"
 
