@@ -65,7 +65,7 @@ My current research and study interests are discrete structures (probability the
 
 **The Hong Kong University of Science and Technology (HKUST)**  
 <span style="display:flex; justify-content:space-between;"><span>*B.Eng in Computer Science (COMP)*</span><span>September 2025 – Present</span></span>
-CGPA: **3.923/4.3** (top **2**% in HKUST)  
+CGPA: **3.923/4.3**  
 Major CGPA: **4.005/4.3**
 
 <details>

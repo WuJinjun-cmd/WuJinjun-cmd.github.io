@@ -62,7 +62,7 @@ author_profile: true
 
 **本科：香港科技大学（HKUST）**  
 <span style="display:flex; justify-content:space-between;"><span>*工学学士（计算机科学）*</span><span>2025年9月 – 至今</span></span>
-GPA: **3.923/4.3**（HKUST 前 2%）  
+GPA: **3.923/4.3**  
 主修GPA: **4.005/4.3**
 
 <details>
