@@ -62,8 +62,8 @@ author_profile: true
 
 **本科：香港科技大学（HKUST）**  
 <span style="display:flex; justify-content:space-between;"><span>*工学学士（计算机科学）*</span><span>2025年9月 – 至今</span></span>
-GPA: **3.99/4.3**（HKUST 前 2%）  
-主修GPA: **4.195/4.3**
+GPA: **3.923/4.3**（HKUST 前 2%）  
+主修GPA: **4.005/4.3**
 
 <details>
   <summary><strong>课程绩点</strong></summary>
@@ -88,7 +88,7 @@ GPA: **3.99/4.3**（HKUST 前 2%）
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>COMP2012</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">面向对象程序设计与数据结构</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">81.9</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>—</strong></td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">2026 秋季</td>
       </tr>
       <tr>
@@ -123,7 +123,7 @@ GPA: **3.99/4.3**（HKUST 前 2%）
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>MATH2121</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">线性代数</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">76.176</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>—</strong></td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">2026 秋季</td>
       </tr>
       <tr>

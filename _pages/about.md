@@ -65,8 +65,8 @@ My current research and study interests are discrete structures (probability the
 
 **The Hong Kong University of Science and Technology (HKUST)**  
 <span style="display:flex; justify-content:space-between;"><span>*B.Eng in Computer Science (COMP)*</span><span>September 2025 – Present</span></span>
-CGPA: **3.99/4.3** (top **2**% in HKUST)  
-Major CGPA: **4.195/4.3**
+CGPA: **3.923/4.3** (top **2**% in HKUST)  
+Major CGPA: **4.005/4.3**
 
 <details>
   <summary><strong>Course Grades</strong></summary>
@@ -91,7 +91,7 @@ Major CGPA: **4.195/4.3**
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>COMP2012</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">Object-Oriented Programming and Data Structures</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">81.9</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>—</strong></td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">Fall 2026</td>
       </tr>
       <tr>
@@ -126,7 +126,7 @@ Major CGPA: **4.195/4.3**
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; white-space:nowrap;"><strong>MATH2121</strong></td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top;">Linear Algebra</td>
         <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">76.176</td>
-        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>—</strong></td>
+        <td style="border:none; padding:0.25em 12px 0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;"><strong>A</strong></td>
         <td style="border:none; padding:0.25em 0; vertical-align:top; text-align:right; white-space:nowrap;">Fall 2026</td>
       </tr>
       <tr>
