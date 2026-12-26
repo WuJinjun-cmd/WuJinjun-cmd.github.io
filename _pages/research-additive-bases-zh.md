@@ -89,7 +89,7 @@ $$
 D(n)=\min\lbrace\lvert A\rvert: A\subseteq\mathbb{Z},\ \lbrace1,\dots,n\rbrace\subseteq A-A\rbrace ,
 $$
 
-并证明极限 $d^{*}=\lim_n D(n)/\sqrt{n}$ 存在。已知的双边估计约为 $2.4244\le d^{*}\le 2.6667$——**常数至今没有确定**，这是「离散极值问题收敛到连续常数」最早的实例之一。同一传统下的经典综述是 Stöhr (1955) 关于自然数基的「已解与未解问题」。
+并证明极限 $d^{\ast}=\lim_n D(n)/\sqrt{n}$ 存在。已知的双边估计约为 $2.4244\le d^{\ast}\le 2.6667$——**常数至今没有确定**，这是「离散极值问题收敛到连续常数」最早的实例之一。同一传统下的经典综述是 Stöhr (1955) 关于自然数基的「已解与未解问题」。
 
 ### 4.2 Cilleruelo–Ruzsa–Vinuesa：把 $g$-Sidon 集写成自卷积不等式
 
@@ -99,7 +99,7 @@ $$
 \sigma=\sup\Bigl\lbrace\int_0^1 f:\ f\ge 0,\ \mathrm{supp}\,f\subseteq[0,1],\ \int_0^1 f(t)f(x-t)\,dt\le 1\ \ \forall x\Bigr\rbrace ,
 $$
 
-并证明 $\lim_{g\to\infty}\liminf_n \beta_g(n)/\sqrt{gn}=\lim_{g\to\infty}\limsup_n \beta_g(n)/\sqrt{gn}=\sigma$。技术上，他们先在 $\mathbb{Z}_p^2$ 中借 Weil 特征和构造出接近最优的 $g$-Sidon 集，再「粘贴」回 $\mathbb{Z}_m$ 与整数区间；副产品是 $\alpha_g=\sqrt{g}+O(g^{3/10})$（$\alpha_g$ 指 $g$-Sidon 集在循环群中的渐近常数）。当前的数值范围是 $1.1509\le\sigma\le 1.2525$，精确值未知。
+并证明 $\lim_{g\to\infty}\liminf_n \beta_g(n)/\sqrt{gn}=\lim_{g\to\infty}\limsup_n \beta_g(n)/\sqrt{gn}=\sigma$。技术上，他们先在 $\mathbb{Z}\_p^2$ 中借 Weil 特征和构造出接近最优的 $g$-Sidon 集，再「粘贴」回 $\mathbb{Z}\_m$ 与整数区间；副产品是 $\alpha_g=\sqrt{g}+O(g^{3/10})$（$\alpha_g$ 指 $g$-Sidon 集在循环群中的渐近常数）。当前的数值范围是 $1.1509\le\sigma\le 1.2525$，精确值未知。
 
 ### 4.3 Barnard–Steinerberger：一个对偶问题
 
@@ -139,11 +139,11 @@ $$
 
 均存在且为正，并猜想 $L_e\ne L_o$（Conjecture 1）。此外，对「至多 $g$ 次」的 $g$-差集（即 $r_{A-A}\le g$，与差基方向相反），他们给出最大基数 $(1+o_g(1))\sqrt{gn}$。
 
-## 5. 第三代：从 $\mathbb{F}_q^n$ 到 $G^n$ {#finite-field-model}
+## 5. 第三代：从 $\mathbb{F}\_q^n$ 到 $G^n$ {#finite-field-model}
 
-加法组合有一条成熟的方法论：把 $\lbrace1,\dots,n\rbrace$ 上的问题搬到**有限域模型** $\mathbb{F}_q^n$，在保持组合结构的同时获得线性代数工具。Roth 定理的三项等差数列版本在 $\mathbb{Z}_4^n$、$\mathbb{F}_q^n$ 上的指数级突破（Croot–Lev–Pach 2017；Ellenberg–Gijswijt 2017）是这一路线的标志性成果，综述见 Green (2005)、Peluse (2024)。
+加法组合有一条成熟的方法论：把 $\lbrace1,\dots,n\rbrace$ 上的问题搬到**有限域模型** $\mathbb{F}\_q^n$，在保持组合结构的同时获得线性代数工具。Roth 定理的三项等差数列版本在 $\mathbb{Z}\_4^n$、$\mathbb{F}\_q^n$ 上的指数级突破（Croot–Lev–Pach 2017；Ellenberg–Gijswijt 2017）是这一路线的标志性成果，综述见 Green (2005)、Peluse (2024)。
 
-$g$-差基方向的最近进展正是沿着这条线：Schmutz–Tait 处理 $\eta_g(\mathbb{F}_p^n)$（奇素数 $p$，偶数/奇数维分开）；Li–Yip 则把底群从「域上的向量空间」放宽为**任意固定有限阿贝尔群** $G$ 的笛卡尔幂 $G^n$。这一步的代价是失去域结构，收益是结论对任意 $G$ 成立。
+$g$-差基方向的最近进展正是沿着这条线：Schmutz–Tait 处理 $\eta_g(\mathbb{F}\_p^n)$（奇素数 $p$，偶数/奇数维分开）；Li–Yip 则把底群从「域上的向量空间」放宽为**任意固定有限阿贝尔群** $G$ 的笛卡尔幂 $G^n$。这一步的代价是失去域结构，收益是结论对任意 $G$ 成立。
 
 ## 6. Li–Yip 的主要结果 {#main-results}
 
@@ -163,9 +163,9 @@ $$
 \eta_1(G^n)=(1+o_n(1))\lvert G\rvert^{n/2},
 $$
 
-且对每个固定 $g$，$\lim_n \eta_g(G^n)/(\sqrt{g}\lvert G\rvert^{n/2})$ 存在。特取 $G_2$ 平凡即得 $\eta_1(G^{2n})=(1+o_n(1))\lvert G\rvert^{n}$，推广了 Schmutz–Tait 关于 $\mathbb{F}_p^n$ 的定理（并统一了奇偶维）。
+且对每个固定 $g$，$\lim_n \eta_g(G^n)/(\sqrt{g}\lvert G\rvert^{n/2})$ 存在。特取 $G_2$ 平凡即得 $\eta_1(G^{2n})=(1+o_n(1))\lvert G\rvert^{n}$，推广了 Schmutz–Tait 关于 $\mathbb{F}\_p^n$ 的定理（并统一了奇偶维）。
 
-**可容许性（定义 1.7）。** 把 $G=\prod_i\mathbb{Z}_{2^{a_i}}$ 中每个 $a_i$ 对应局部量
+**可容许性（定义 1.7）。** 把 $G=\prod_i\mathbb{Z}\_{2^{a_i}}$ 中每个 $a_i$ 对应局部量
 
 $$
 \varphi(a)=
@@ -176,9 +176,9 @@ $$
 \qquad \Phi(G)=\sum_i\varphi(a_i),
 $$
 
-要求 $\Phi(G)\ge 0$。直觉是：$\mathbb{Z}_2$ 因子（$\varphi=-1$）消耗预算，$\mathbb{Z}_8,\mathbb{Z}_{64},\dots$ 这样的高指数因子可以补偿。作者用分拆理论（Hardy–Ramanujan 公式）估计「坏」2-群的数量，证明**几乎所有有限阿贝尔 2-群都是可容许的**。
+要求 $\Phi(G)\ge 0$。直觉是：$\mathbb{Z}\_2$ 因子（$\varphi=-1$）消耗预算，$\mathbb{Z}\_8,\mathbb{Z}\_{64},\dots$ 这样的高指数因子可以补偿。作者用分拆理论（Hardy–Ramanujan 公式）估计「坏」2-群的数量，证明**几乎所有有限阿贝尔 2-群都是可容许的**。
 
-**条件不能随便去掉。** $G_2=\mathbb{Z}_2$ 时 $\eta_1(\mathbb{Z}_2^{2n})=\eta_2(\mathbb{Z}_2^{2n})\ge \sqrt{2}\cdot 2^n$：基准是 $2^n$，真实值却约为基准的 $1.414$ 倍，两个子列的极限不相等——这正是「可容许」要排除的情形。
+**条件不能随便去掉。** $G_2=\mathbb{Z}\_2$ 时 $\eta_1(\mathbb{Z}\_2^{2n})=\eta_2(\mathbb{Z}\_2^{2n})\ge \sqrt{2}\cdot 2^n$：基准是 $2^n$，真实值却约为基准的 $1.414$ 倍，两个子列的极限不相等——这正是「可容许」要排除的情形。
 
 **附录的显式界。** 对 $p$ 素、$2\le k\le\min\lbrace p^n,p^{sn/2}\rbrace$，
 
@@ -187,7 +187,7 @@ $$
 \eta_{k^2-k}(\mathbb{Z}_{p^s}^{2n})\le k(p^{sn}-1),
 $$
 
-且由 $S=\bigcup_{i=1}^{k}\lbrace(x,\alpha_i x):x\in R^{*}\rbrace$ 满足 $-S=S$，**同一个集合同时是加法基与差基**——这是全文最漂亮的「一石二鸟」。
+且由 $S=\bigcup_{i=1}^{k}\lbrace(x,\alpha_i x):x\in R^{\ast}\rbrace$ 满足 $-S=S$，**同一个集合同时是加法基与差基**——这是全文最漂亮的「一石二鸟」。
 
 ## 7. 方法拆解 {#methods}
 
@@ -214,9 +214,9 @@ $$
 
 故 $\eta_1=(1+o_n(1))p^{sn}$，进而奇阶 $G$ 满足 $\eta_1(G^{2n})=(1+o_n(1))\lvert G\rvert^{n}$。
 
-**（3）相对差集（RDS）作为初始块。** 一个 $(m,n,k,\lambda)$-RDS 本身就是一个 $\lambda$-差基（在 $G\setminus N$ 上）。两个典型来源：$\lbrace(x,x^2):x\in\mathbb{F}_{p^n}\rbrace$，以及 $\mathrm{GR}(4,n)$ 的 Teichmüller 系（给出 $(2^n,2^n,2^n,1)$-RDS）。
+**（3）相对差集（RDS）作为初始块。** 一个 $(m,n,k,\lambda)$-RDS 本身就是一个 $\lambda$-差基（在 $G\setminus N$ 上）。两个典型来源：$\lbrace(x,x^2):x\in\mathbb{F}\_{p^n}\rbrace$，以及 $\mathrm{GR}(4,n)$ 的 Teichmüller 系（给出 $(2^n,2^n,2^n,1)$-RDS）。
 
-**（4）$p=2$ 的障碍与绕行。** $\mathbb{Z}_2^{2n}$ 上不存在上述 RDS，于是 Li–Yip 改走中间层次：先证 $\eta_1(\mathbb{Z}_4^n)\le 2^n+\frac{3}{\sqrt{2}}2^{n/2}$；再借 $\mathrm{GR}(4,n)$ 上的乘法 $(x_1,y_1)(x_2,y_2)=(x_1+x_2,\,y_1+y_2+x_1x_2)$ 使 $R^{*}R\cong\mathbb{Z}_8^n\times\mathbb{Z}_2^n$，得 $\eta_1(\mathbb{Z}_8^n\times\mathbb{Z}_2^n)=(1+o_n(1))4^n$；最后沿商群 $\mathbb{Z}_{2^{2s}}^n/\mathbb{Z}_{2^{2(s-1)}}^n\cong\mathbb{Z}_4^n$ 归纳，逐步把可容许 2-群约化到平凡群。
+**（4）$p=2$ 的障碍与绕行。** $\mathbb{Z}\_2^{2n}$ 上不存在上述 RDS，于是 Li–Yip 改走中间层次：先证 $\eta_1(\mathbb{Z}\_4^n)\le 2^n+\frac{3}{\sqrt{2}}2^{n/2}$；再借 $\mathrm{GR}(4,n)$ 上的乘法 $(x_1,y_1)(x_2,y_2)=(x_1+x_2,\,y_1+y_2+x_1x_2)$ 使 $R^{\ast}R\cong\mathbb{Z}\_8^n\times\mathbb{Z}\_2^n$，得 $\eta_1(\mathbb{Z}\_8^n\times\mathbb{Z}\_2^n)=(1+o_n(1))4^n$；最后沿商群 $\mathbb{Z}\_{2^{2s}}^n/\mathbb{Z}\_{2^{2(s-1)}}^n\cong\mathbb{Z}\_4^n$ 归纳，逐步把可容许 2-群约化到平凡群。
 
 **（5）为什么是「渐近锐利」。** 上界形如 $(\sqrt{g}+O_G(1))(1+o_n(1))\lvert G\rvert^{n}$，下界是 $\sqrt{g}\lvert G\rvert^{n}$（$g\ge 2$），两者的比值随 $g\to\infty$ 趋于 1、随 $n\to\infty$ 趋于 1——没有留下常数间隙，这就是「asymptotically sharp」的含义。
 
@@ -230,9 +230,9 @@ $$
 
 ## 9. 几个可以动手算的小例子 {#examples}
 
-1. **$\mathbb{Z}_2^{2n}$ 的反例。** 取 $G_2=\mathbb{Z}_2$，则 $\eta_1(\mathbb{Z}_2^{2n})\ge\sqrt{2}\cdot2^n$。原因是 $\mathbb{Z}_2^{2n}$ 上不存在 $(2^n,2^n,2^n,1)$-型 RDS，覆盖效率被卡在 $1.414$ 倍基准上；这也是「可容许条件不可去」的最简证据。
-2. **$\mathbb{Z}_{p^s}^{2n}$ 的双重身份。** 取 $k=2$：$S=\lbrace(x,x),(x,\alpha x):x\in R^{*}\rbrace$，$-S=S$，故它同时是 $2$-加法基与 $2$-差基，大小约 $2p^{sn}$，而上界公式给的是 $k(p^{sn}-1)=2p^{sn}-2$——几乎不多花一分钱。
-3. **两个常数的区别。** 区间 $\lbrace1,\dots,n\rbrace$ 上最优的 $1$-差基约为 $2.42\sqrt{n}$（Rédei–Rényi 型构造），而在 $\mathbb{Z}_N$ 上计数下界 $\sqrt{N}$ 与构造同阶——「模板 + 平移」的区间构造比群上的构造贵得多，这也是 Li–Yip 必须重做构造、不能直接搬用整数结果的原因。
+1. **$\mathbb{Z}\_2^{2n}$ 的反例。** 取 $G_2=\mathbb{Z}\_2$，则 $\eta_1(\mathbb{Z}\_2^{2n})\ge\sqrt{2}\cdot2^n$。原因是 $\mathbb{Z}\_2^{2n}$ 上不存在 $(2^n,2^n,2^n,1)$-型 RDS，覆盖效率被卡在 $1.414$ 倍基准上；这也是「可容许条件不可去」的最简证据。
+2. **$\mathbb{Z}\_{p^s}^{2n}$ 的双重身份。** 取 $k=2$：$S=\lbrace(x,x),(x,\alpha x):x\in R^{\ast}\rbrace$，$-S=S$，故它同时是 $2$-加法基与 $2$-差基，大小约 $2p^{sn}$，而上界公式给的是 $k(p^{sn}-1)=2p^{sn}-2$——几乎不多花一分钱。
+3. **两个常数的区别。** 区间 $\lbrace1,\dots,n\rbrace$ 上最优的 $1$-差基约为 $2.42\sqrt{n}$（Rédei–Rényi 型构造），而在 $\mathbb{Z}\_N$ 上计数下界 $\sqrt{N}$ 与构造同阶——「模板 + 平移」的区间构造比群上的构造贵得多，这也是 Li–Yip 必须重做构造、不能直接搬用整数结果的原因。
 
 ## 10. 开放问题 {#open}
 
@@ -245,7 +245,7 @@ $$
 **文献中尚未解决的相关问题：**
 
 4. $\lim_n\beta_g(n)/\sqrt{n}$ 在 $g\ge 4$ 时是否存在（CRV 时代遗留）。
-5. $\sigma$、$\tau$、$d^{*}$ 的精确值（目前只有数值区间）。
+5. $\sigma$、$\tau$、$d^{\ast}$ 的精确值（目前只有数值区间）。
 6. 是否存在 $\varepsilon\gt 0$ 与有限阿贝尔群列，使 $\eta_1(G)\gt \varepsilon\sqrt{\lvert G\rvert}$ 且间隙不可消除（Schmutz–Tait 转述的公开问题）。
 
 ## 11. 阅读路线 {#reading-route}
@@ -267,8 +267,8 @@ $$
 9. K. O'Bryant, A complete annotated bibliography of work related to Sidon sequences, *Electron. J. Combin.* DS11 (2004).
 10. B. Green, Finite field models in additive combinatorics, *Surveys in Combinatorics 2005*, LMS Lecture Note Ser. 327, 1–27.
 11. J. Cilleruelo, I. Ruzsa, C. Vinuesa, Generalized Sidon sets, *Adv. Math.* 225 (2010) 2786–2807；[arXiv:0909.5024](https://arxiv.org/abs/0909.5024).
-12. E. Croot, V. F. Lev, P. P. Pach, Progression-free sets in $\mathbb{Z}_4^n$ are exponentially small, *Ann. of Math.* 185 (2017) 331–337.
-13. J. S. Ellenberg, D. Gijswijt, On large subsets of $\mathbb{F}_q^n$ with no three-term arithmetic progression, *Ann. of Math.* 185 (2017) 339–343.
+12. E. Croot, V. F. Lev, P. P. Pach, Progression-free sets in $\mathbb{Z}\_4^n$ are exponentially small, *Ann. of Math.* 185 (2017) 331–337.
+13. J. S. Ellenberg, D. Gijswijt, On large subsets of $\mathbb{F}\_q^n$ with no three-term arithmetic progression, *Ann. of Math.* 185 (2017) 339–343.
 14. T. Banakh, V. Gavrylkiv, Difference bases in finite Abelian groups, *Acta Sci. Math. (Szeged)* 85 (2019) 119–137；[arXiv:1704.02471](https://arxiv.org/abs/1704.02471).
 15. T. Banakh, V. Gavrylkiv, Difference bases in cyclic groups, *J. Algebra Appl.* 18 (2019) 1950081.
 16. R. C. Barnard, S. Steinerberger, Three convolution inequalities on the real line with connections to additive combinatorics, *J. Number Theory* 207 (2020) 42–55；[arXiv:1903.08731](https://arxiv.org/abs/1903.08731).
