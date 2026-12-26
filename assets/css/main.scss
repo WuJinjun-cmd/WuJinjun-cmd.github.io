@@ -37,3 +37,38 @@
     "layout/sidebar",
     "layout/json_cv"
 ;
+
+/* Anchor jumps must not hide the heading behind the fixed masthead (70px tall) */
+h1[id],
+h2[id],
+h3[id],
+h4[id] {
+  scroll-margin-top: 84px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Extend the article to the right: the .page block floats right, so removing its
+   right padding widens the text without moving the fixed author sidebar. */
+@media screen and (min-width: 1024px) {
+  .page {
+    padding-right: 0;
+  }
+}
+
+/* Homepage heading hierarchy: section titles (h2) stand out, entry titles (h3)
+   sit one level below them. */
+.page__content h2 {
+  font-size: 1.55em;
+  margin-top: 2.2em;
+  padding-bottom: 0.35em;
+  border-bottom: 2px solid var(--global-border-color);
+}
+
+.page__content h3 {
+  font-size: 1.12em;
+  margin-top: 1.7em;
+  margin-bottom: 0.25em;
+}

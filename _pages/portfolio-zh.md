@@ -10,7 +10,7 @@ author_profile: true
   }
 </style>
 
-一个朴素的计算机科学大二学生的公开学习日志。我目前的研究和学习兴趣为概率、图论与机器学习理论。
+主页背后的完整索引：仓库链接、一句话摘要，以及已经过了一遍的知识点。
 
 ## 项目
 
@@ -32,7 +32,7 @@ author_profile: true
 ### [Agent Breaker](https://play.lakera.ai/) — Lakera
 GenAI 安全竞赛 —— 通过 prompt injection 攻击黑掉真实世界的 AI 智能体，**1787 分 · 前 200（前 2%）**。
 
-### Skill Writer Skill
+### [Skill Writer Skill](https://github.com/WuJinjun-cmd/skill-writer-skill)
 一个用于编写其他 Claude Code 技能的元工具。
 
 ## 学习日志
@@ -112,31 +112,7 @@ GenAI 安全竞赛 —— 通过 prompt injection 攻击黑掉真实世界的 AI
 
 </details>
 
-## 技能
-
-- **编程语言:** Python, C++, C
-- **机器学习 / 深度学习框架:** Scikit-Learn, Keras, PyTorch
-- **数据处理与可视化:** NumPy, Pandas, Matplotlib
-- **操作系统:** Linux
-- **排版:** LaTeX
-- **语言:** 普通话（母语），英语（IELTS 7.0）
-
-## 荣誉与奖项
-
-- **工程学院 院长荣誉名单（Dean's List）**，HKUST — 2025-26 秋季、2025-26 春季
-- **本科生继续学习奖学金计划**（HKD 40,000，2026）
-
-## 笔记
-
-自编 LaTeX 课程笔记 —— 见 [课程](/zh/courses/) 页面。
-
-## 个人
-
-<div style="font-style:italic; display:flex; flex-wrap:wrap; column-gap:3em; row-gap:1.5em; align-items:flex-start;">
-  <div>我的少年心气<br>已经腐烂在过去，<br>而如今的我<br>只是一具平庸的躯壳。</div>
-  <div>我试图探寻人活着的意义，<br>但唯独感受到<br>连续的不幸<br>与离散的幸福<br>交织着贯穿，<br>皆是我的煎熬。</div>
-</div>
-<div style="text-align:right; font-style:italic; margin-top:0.3em;">——2026.11.27</div>
+## 其他
 
 - Claude Code 技能：[schedule-skill](https://github.com/WuJinjun-cmd/schedule-skill)、[skill-writer-skill](https://github.com/WuJinjun-cmd/skill-writer-skill)、[emotion-value-skill](https://github.com/WuJinjun-cmd/emotion-value-skill)
 - 参考 fork：[vit-pytorch](https://github.com/WuJinjun-cmd/vit-pytorch)、[Pytorch-VAE-tutorial](https://github.com/WuJinjun-cmd/Pytorch-VAE-tutorial)

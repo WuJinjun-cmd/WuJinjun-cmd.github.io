@@ -1,22 +1,29 @@
 # The following is the order of the links in the header of the website.
 #
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
+# The homepage is one continuous page, so most header links jump to its sections.
+# Changing the order here will adjust the order of the links in the header.
 
 main:
+  - title: "Education"
+    title_zh: "教育"
+    url: /#education
+
+  - title: "Research"
+    title_zh: "研究"
+    url: /#research
+
+  - title: "Projects"
+    title_zh: "项目"
+    url: /#projects
+
   - title: "Courses"
     title_zh: "课程"
-    url: /courses/
+    url: /#courses
 
   - title: "Services"
     title_zh: "服务"
-    url: /services/
-
-  - title: "Portfolio"
-    title_zh: "作品集"
-    url: /portfolio/
+    url: /#services
 
   - title: "Miscellaneous"
-    title_zh: "其他"
-    url: /misc/
+    title_zh: "杂项"
+    url: /#misc

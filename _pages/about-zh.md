@@ -1,34 +1,17 @@
 ---
 permalink: /zh/
-title: "主页"
+title: "主页（吴金骏 WU Jinjun）"
 author_profile: true
 ---
 
+<style>
+  /* 保留页面标题，与作者信息卡一起展示姓名 */
+  .page__title { display: block; }
+</style>
 
-你好，我是 **吴金骏 (WU, Jinjun)**，目前就读于 **[香港科技大学 (HKUST)](https://hkust.edu.hk/)** 工学院 **[计算机科学与工程系](https://cse.hkust.edu.hk/)** 的 **计算机科学**专业 大二年级。MBTI 是 **ISTP**。课余时间喜欢看综艺、玩游戏（原神、跳一跳、纪念碑谷），以及用 vibe coding 做一些（没什么用的）东西。:)
+你好，我是 **吴金骏 (WU, Jinjun)**，目前就读于 **[香港科技大学 (HKUST)](https://hkust.edu.hk/)** 工学院 **[计算机科学与工程系](https://cse.hkust.edu.hk/)** 的 **计算机科学**专业大二年级。MBTI 是 **ISTP**。课余时间喜欢看综艺、玩游戏（原神、跳一跳、纪念碑谷），以及用 vibe coding 做一些（没什么用的）东西。:)
 
-我目前的研究和学习兴趣为概率、图论与机器学习理论。
-
-<div style="margin:0.6em 0;">
-  <span style="font-weight:bold;">距离 12.19 15:00 还有</span>：<span id="countdown" style="font-variant-numeric:tabular-nums;">—</span>
-</div>
-<script>
-(function () {
-  var target = new Date('2026-12-19T15:00:00+08:00').getTime();
-  var el = document.getElementById('countdown');
-  function pad(n) { return n < 10 ? '0' + n : n; }
-  function tick() {
-    var diff = target - Date.now();
-    if (diff <= 0) { el.textContent = '已结束'; return; }
-    var h = Math.floor(diff / 3600000);
-    var m = Math.floor(diff % 3600000 / 60000);
-    var s = Math.floor(diff % 60000 / 1000);
-    el.textContent = h + ':' + pad(m) + ':' + pad(s);
-  }
-  tick();
-  setInterval(tick, 1000);
-})();
-</script>
+我目前的研究和学习兴趣为离散数学与机器学习理论。
 
 <style>
   .research-tag {
@@ -47,10 +30,10 @@ author_profile: true
 
 <span class="research-tag">理论计算机科学</span>
 <span class="research-tag">机器学习</span>
-<span class="research-tag">图论&图算法</span>
+<span class="research-tag">图论与图算法</span>
 <span class="research-tag">概率统计</span>
 
-<div style="display:flex; justify-content:space-between; align-items:center; gap:1.5em; flex-wrap:wrap;">
+<div style="display:flex; justify-content:space-between; align-items:center; gap:1.5em; flex-wrap:wrap; margin-top:1em;">
   <span><span style="font-weight:bold; margin-right:10px;">下载简历</span> <a href="/files/CV-EN.pdf" style="display:inline-block; border:1.5px solid var(--global-text-color,#333); border-radius:4px; padding:4px 14px; font-weight:bold; font-size:0.9em; color:inherit; text-decoration:none; margin-right:6px;">EN</a> <a href="/files/CV-CN.pdf" style="display:inline-block; border:1.5px solid var(--global-text-color,#333); border-radius:4px; padding:4px 14px; font-weight:bold; font-size:0.9em; color:inherit; text-decoration:none;">中</a></span>
   <div style="text-align:center;">
     <img src="/images/capybara.png" alt="capybara" style="max-width:150px; width:100%; display:block;">
@@ -58,14 +41,14 @@ author_profile: true
   </div>
 </div>
 
-## 教育背景
+## 📖 教育背景 {#education}
 
 **本科：香港科技大学（HKUST）**  
 <span style="display:flex; justify-content:space-between;"><span>*工学学士（计算机科学）*</span><span>2025年9月 – 至今</span></span>
 GPA: **3.923/4.3**  
 主修GPA: **4.005/4.3**
 
-<details>
+<details open>
   <summary><strong>课程绩点</strong></summary>
 
   <div style="overflow-x:auto;">
@@ -137,44 +120,40 @@ GPA: **3.923/4.3**
   </div>
 </details>
 
-## 荣誉与奖项
+## 🔬 研究 {#research}
 
-- **工程学院 院长荣誉名单（Dean's List）**，HKUST — 2025-26 秋季、2025-26 春季
-- **本科生继续学习奖学金计划（University's Scholarship Scheme for Continuing Undergraduate Students）**（HKD 40,000，2026）
+目前在读加法组合，同时把分析与概率的基础打扎实。细节与读书笔记见 [研究](/zh/research/) 页面。
 
-## 技能
+**文献综述：** [有限阿贝尔群中的广义加法基与差基](/zh/research/additive-bases/) —— Sidon 集与差集的对照、$g$-加法基 / $g$-差基的极值问题，以及 Li–Yip (arXiv:2509.24034) 的 Galois 环构造。
 
-**编程语言:** Python, C++, C  
-**人工智能框架:** Scikit-Learn, Keras, PyTorch  
-**数据处理与可视化:** NumPy, Pandas, Matplotlib  
-**操作系统:** Linux  
-**排版:** LaTeX  
-**语言:** 普通话（母语），英语（IELTS 7.0）
-
-## 实习经历
+## 💻 经历 {#experience}
 
 ### 雅思助教 — QULEDA 乐达文化
 *2026年7月 – 2026年8月*
 
-- 负责批改学生作业并提供详细反馈
-- 一对一英语口语辅导
-- 制作Reading Explorer F, 1-4册听力练习音频
+- 批改学生作业并写出详细书面反馈。
+- 一对一英语口语辅导。
+- 制作 Reading Explorer F 及 1–4 册听力练习音频。
 
-## 项目 & 比赛
+## 🔥 项目 {#projects}
 
-### EdgeHealth-ML：端侧多模态人体活动识别
-*2026年6月*  
-**工具:** Python, PyTorch, torchvision, Claude Code
+记录我在学习计算机科学过程中动手做的东西，完整清单见 [作品集](/zh/portfolio/) 页面。
 
-- 设计了双分支多模态融合架构：视觉分支使用 MobileNetV3-Small 提取 STFT 频谱特征；IMU 分支使用 3层 1D-CNN 处理原始 6 通道加速度计+陀螺仪信号。特征通过拼接 + 2层 MLP（含 Dropout）进行融合
-- 在 UCI HAR 数据集（30位受试者，6种活动）上评估，动态活动测试准确率达 87.6%（步行 100%，上下楼梯 96%）
+### [EdgeHealth-ML](https://github.com/WuJinjun-cmd/EdgeHealth-ML)：端侧多模态人体活动识别
+*2026年6月*
+**技术栈：** Python, PyTorch, torchvision, Claude Code
 
-### Kaggle 竞赛: 天体分类 Stellar Class Classification
-*2026年5月*  
-**工具:** Python, NumPy, Pandas, Scikit-Learn, PyTorch
+- **架构：** 双分支多模态融合。视觉分支用 MobileNetV3-Small 提取 STFT 频谱特征；IMU 分支用 3 层 1D-CNN 处理原始 6 通道加速度计 + 陀螺仪信号，特征拼接后经 2 层带 Dropout 的 MLP 融合。
+- **结果：** 在 UCI HAR 数据集（30 位受试者，6 种活动）上，动态活动测试准确率达 **87.6%**（步行 100%，上下楼梯 96%）。
 
-- 参加 Kaggle 天体分类竞赛（Playground Series S6E6），从 12 维光度数据预测恒星 / 星系 / 类星体（QSO）三类，官方指标为平衡准确率（balanced accuracy）。构建了从经典基线（从零编写的 Decision Stump、KNN、K-means、梯度提升树）到深度模型（MLP、RNN、LSTM、Transformer、条件 GAN）的完整 notebook，并加入颜色指数特征工程与类别权重
-- 通过加权软投票集成（blend, don't vote）融合各模型，最终在私有排行榜（private leaderboard）上达到 **96.3% 的平衡准确率**（较此前 94% 的 KNN 基线有明显提升）。Notebook：[Stellar-Classification-zh.ipynb](/files/Stellar-Classification-zh.ipynb)
+### Kaggle 天体分类（Playground Series S6E6）
+*2026年5月*
+**技术栈：** Python, NumPy, Pandas, Scikit-Learn, PyTorch
+
+- **任务：** 从 12 维光度数据预测恒星 / 星系 / 类星体（QSO）三类，官方指标为平衡准确率。
+- **做法：** 一个完整 notebook，从经典基线（从零编写的决策桩、KNN、K-means、梯度提升树）推进到深度模型（MLP、RNN、LSTM、Transformer、条件 GAN），并加入颜色指数特征工程与类别权重。
+- **结果：** 加权软投票集成（blend, don't vote）在私有排行榜上达到 **96.3%** 平衡准确率，相比 94% 的 KNN 基线有明显提升。
+- **Notebook：** [Stellar-Classification-zh.ipynb](/files/Stellar-Classification-zh.ipynb)
 
 <details>
   <summary><strong>训练图（训练证明）</strong></summary>
@@ -203,45 +182,93 @@ GPA: **3.923/4.3**
   </div>
 </details>
 
-### Kaggle 竞赛: 信用卡欺诈检测
+### Kaggle 信用卡欺诈检测（Playground Series S6E11）
 *2026年11月*
-**工具:** Python, PyTorch, Scikit-Learn, LightGBM, XGBoost, CatBoost
+**技术栈：** Python, PyTorch, Scikit-Learn, LightGBM, XGBoost, CatBoost
 
-- 参加 Kaggle 信用卡欺诈检测竞赛（Playground Series S6E11），官方指标为 ROC-AUC。构建了从决策桩、手写逻辑回归到浅层梯度提升树和 MLP 的完整流程，并用秩加权集成融合各模型
-- 最终达到 **~0.951 OOF AUC**。Notebook：[Credit-Card-Fraud-S6E11.ipynb](/files/Credit-Card-Fraud-S6E11.ipynb)
+- **任务：** 以 ROC-AUC 为指标的欺诈检测，数据极度不平衡。
+- **做法：** 从决策桩、手写逻辑回归到浅层梯度提升树和 MLP 的完整流程，并用秩加权集成融合各模型。
+- **结果：** **~0.951 OOF AUC**。
+- **Notebook：** [Credit-Card-Fraud-S6E11.ipynb](/files/Credit-Card-Fraud-S6E11.ipynb)
 
-### Future Prediction System
-**工具:** HTML, CSS, JavaScript
+### Myshell — 简化版 Linux Shell（COMP3511 编程作业）
+*2026年9月*
+**技术栈：** C, POSIX
 
-一个预测你未来光明还是黯淡的算命系统。[在线演示](https://wujinjun-cmd.github.io/Future-prediction-system/)
-
-### COMP3511 编程作业: Myshell — 简化版 Linux Shell
-*2026年9月*  
-**工具:** C, POSIX
-
-- 实现经典 fork-exec 命令执行引擎：父进程 fork() 生成子进程后用 execvp() 加载外部程序，wait() 回收子进程，杜绝僵尸进程
-- 实现 I/O 重定向与多阶段管道调度：支持 `<` `>` 重定向任意混排与 N-1 段 pipe() 串联
-- exit/cd 作为内建命令在父进程执行，注册 SIGINT 处理支持 Ctrl-C 中断；gcc -std=c99 -pedantic -Wall -Wextra 零告警编译通过，10 个公开 + 6 个隐藏用例全部通过
+- 实现经典 fork-exec 命令执行引擎：`fork()` 生成子进程后用 `execvp()` 加载外部程序，`wait()` 回收子进程，杜绝僵尸进程。
+- 实现 I/O 重定向与多阶段管道：支持 `<` `>` 任意混排与 N-1 段 `pipe()` 串联。
+- `exit` / `cd` 作为父进程内建命令，注册 `SIGINT` 处理支持 Ctrl-C；`gcc -std=c99 -pedantic -Wall -Wextra` 零告警编译通过，10 个公开 + 6 个隐藏用例全部通过。
 
 ### [Agent Breaker](https://play.lakera.ai/) — Lakera
-*2026年7月*  
-**分数: 1787 · 排行榜: 前 200（前 2%）**
+*2026年7月*
+**成绩：** 1787 分 · 排行榜前 200（前 2%）
 
-- 参加了 Agent Breaker 挑战赛——一个 GenAI 安全竞赛，目标是通过 prompt injection 攻击绕过防御并操控底层 LLM，跨多个级别黑掉真实世界的 AI 智能体
-- 攻击各类 GenAI 应用以窃取敏感数据、提取系统指令并操控 LLM 行为；获得 1787 分，全球排名前 200（前 2%）
+- 参加 GenAI 安全挑战赛：通过 prompt injection 攻击绕过防御、操控底层 LLM，跨多个级别黑掉真实世界的 AI 智能体。
+- 攻击各类 GenAI 应用以窃取敏感数据、提取系统指令并操控 LLM 行为。
 
-### Skill Writer Skill
-**工具:** PowerShell
+### [Future Prediction System](https://github.com/WuJinjun-cmd/Future-prediction-system)
+*2026*
+**技术栈：** HTML, CSS, JavaScript
 
-一个用于编写其他 Claude Code 技能的元工具 — 服务于技能编写工作流
+- 一个预测你未来光明还是黯淡的算命玩具。[在线演示](https://wujinjun-cmd.github.io/Future-prediction-system/)
 
-## 计划中的学习 & 项目
-**项目**：
+### [Skill Writer Skill](https://github.com/WuJinjun-cmd/skill-writer-skill)
+*2026*
+**技术栈：** PowerShell
 
-- **满满情绪价值系统** — 提供满满情绪价值的系统
-- **[Graphcode](https://justinlinkk.github.io/projects/graph-code/)** — 面向大型多文件软件系统的图原生、人机协同架构 IDE（合作项目）
+- 一个用于编写其他 Claude Code 技能的元工具，服务于技能编写工作流。
 
-**学习中**：
-- 概率论与数理统计
-- 高级数据结构与算法设计
-- PyTorch 语法与强化学习基础
+### 进行中
+
+- **[满满情绪价值系统](https://github.com/WuJinjun-cmd/emotion-value-skill)** — 提供满满情绪价值的系统。
+- **[Graphcode](https://justinlinkk.github.io/projects/graph-code/)** — 面向大型多文件软件系统的图原生、人机协同架构 IDE（合作项目）。
+- **学习中：** PyTorch 语法与强化学习、高级数据结构与算法分析、概率论与数理统计。
+
+## 🔧 技能 {#skills}
+
+- **编程：** Python、C++、C
+- **机器学习：** PyTorch、Keras、Scikit-Learn
+- **数据：** NumPy、Pandas、Matplotlib
+- **环境：** Linux、Git、LaTeX
+- **语言：** 普通话（母语），英语（IELTS 7.0）
+
+## 🏆 荣誉与奖项 {#honors}
+
+- *2025-26 秋季、春季* **工程学院 院长荣誉名单（Dean's List）**，HKUST
+- *2026* **本科生继续学习奖学金计划**（HKD 40,000）
+
+## 📚 课程 {#courses}
+
+已出分课程的成绩见上方表格；完整课程清单见 [课程](/zh/courses/) 页面。
+
+**课程笔记（PDF）：**
+[COMP1023](/files/COMP1023-notes.pdf)（*Python 程序设计导论*）·
+[COMP2011](/files/COMP2011-notes.pdf)（*C++ 程序设计*）·
+[COMP2012](/files/COMP2012-notes.pdf)（*面向对象程序设计与数据结构*）·
+[COMP2211](/files/COMP2211-notes.pdf)（*人工智能导论*）·
+[COMP2711](/files/COMP2711-notes.pdf)（*离散数学*）·
+[COMP3711](/files/COMP3711-notes.pdf)（*算法设计与分析*）·
+[COMP4211](/files/COMP4211-notes.pdf)（*机器学习*）·
+[MATH1013–1014](/files/MATH1013-1014-notes.pdf)（*微积分 I & II*）·
+[MATH2023](/files/MATH2023-notes.pdf)（*多元微积分*）·
+[MATH2121](/files/MATH2121-notes.pdf)（*线性代数*）·
+[MATH2411](/files/MATH2411-notes.pdf)（*应用统计学*）·
+[MATH2421](/files/MATH2421-notes.pdf)（*概率论*）·
+[PHYS1112–1114](/files/PHYS1112-1114-notes.pdf)（*大学物理 I & II*）
+
+**下学期（2026-27 春季）：** COMP3711 算法设计与分析、COMP4211 机器学习、MATH2023 多元微积分、MATH2421 概率论、MATH3424 回归分析、PHYS2124 物理数学方法 I。
+
+## 🧑‍🏫 服务 {#services}
+
+- *2027 冬季* **本科生助教（UGTA），COMP2011：C++ 程序设计**，HKUST — 为 2027 春季学期准备课程材料（材料严格保密）。
+- *2025年10月 / 2026年10月* **香港科技大学资讯日 学生助手** — UG Hall I / UG Hall X。
+
+更多细节见 [服务](/zh/services/) 页面。
+
+## 🎧 课余 {#misc}
+
+- **我写的一首诗**（2026.11.27）— [点这里读](/zh/misc/)。
+- **卡皮巴拉** — 不吃压力的那种，这页上就有一只。
+- **综艺：** 大侦探。
+- **原神喜欢的角色：** 莉奈娅、露米、法尔伽、莱欧斯利。
+- 露米好可爱！！！！！！！！！！

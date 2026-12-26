@@ -23,6 +23,8 @@ author_profile: true
 ### COMP2011: Programming with C++ — Undergraduate Teaching Assistant (UGTA)
 *Winter 2027*
 
+Preparing course materials for the **Spring 2027** offering. The materials are strictly confidential.
+
 **UGTA rules:**
 - Uphold academic integrity
 - Complete the conflict-of-interest form before starting (skip the duty if there's a conflict)

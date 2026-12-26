@@ -1,37 +1,25 @@
 ---
 permalink: /
-title: "Homepage"
+title: "Homepage (WU Jinjun 吴金骏)"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
+<style>
+  /* the page title "Homepage" is redundant: the author card already shows the name */
+  .page__title { display: block; }
+</style>
 
 Hi, I'm **吴金骏 (WU, Jinjun)**, a Year 2 undergraduate in the **B.Eng in Computer Science (COMP)** program at the **[Department of Computer Science and Engineering (CSE)](https://cse.hkust.edu.hk/)**, School of Engineering, **[The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/)**. My MBTI is **ISTP**. In my spare time, I enjoy watching variety shows, playing games (Genshin Impact, Tiào Yī Tiào, Monument Valley), and building random (mostly useless) things with vibe coding. :)
 
-My current research and study interests are discrete structures (probability theory, graph theory) and machine learning theory.
+My current research and study interests are discrete mathematics and machine learning theory.
 
-<div style="margin:0.6em 0;">
-  <span style="font-weight:bold;">Countdown to 12.19 15:00</span>：<span id="countdown" style="font-variant-numeric:tabular-nums;">—</span>
-</div>
-<script>
-(function () {
-  var target = new Date('2026-12-19T15:00:00+08:00').getTime();
-  var el = document.getElementById('countdown');
-  function pad(n) { return n < 10 ? '0' + n : n; }
-  function tick() {
-    var diff = target - Date.now();
-    if (diff <= 0) { el.textContent = 'ended'; return; }
-    var h = Math.floor(diff / 3600000);
-    var m = Math.floor(diff % 3600000 / 60000);
-    var s = Math.floor(diff % 60000 / 1000);
-    el.textContent = h + ':' + pad(m) + ':' + pad(s);
-  }
-  tick();
-  setInterval(tick, 1000);
-})();
-</script>
+<span class="research-tag">Theoretical Computer Science (TCS)</span>
+<span class="research-tag">Machine Learning (ML)</span>
+<span class="research-tag">Graph</span>
+<span class="research-tag">Probability</span>
 
 <style>
   .research-tag {
@@ -48,12 +36,7 @@ My current research and study interests are discrete structures (probability the
   }
 </style>
 
-<span class="research-tag">Theoretical Computer Science (TCS)</span>
-<span class="research-tag">Machine Learning (ML)</span>
-<span class="research-tag">Graph</span>
-<span class="research-tag">Probability</span>
-
-<div style="display:flex; justify-content:space-between; align-items:center; gap:1.5em; flex-wrap:wrap;">
+<div style="display:flex; justify-content:space-between; align-items:center; gap:1.5em; flex-wrap:wrap; margin-top:1em;">
   <span><span style="font-weight:bold; margin-right:10px;">Download CV</span> <a href="/files/CV-EN.pdf" style="display:inline-block; border:1.5px solid var(--global-text-color,#333); border-radius:4px; padding:4px 14px; font-weight:bold; font-size:0.9em; color:inherit; text-decoration:none; margin-right:6px;">EN</a> <a href="/files/CV-CN.pdf" style="display:inline-block; border:1.5px solid var(--global-text-color,#333); border-radius:4px; padding:4px 14px; font-weight:bold; font-size:0.9em; color:inherit; text-decoration:none;">中</a></span>
   <div style="text-align:center;">
     <img src="/images/capybara.png" alt="capybara" style="max-width:150px; width:100%; display:block;">
@@ -61,14 +44,14 @@ My current research and study interests are discrete structures (probability the
   </div>
 </div>
 
-## Education
+## 📖 Education {#education}
 
 **The Hong Kong University of Science and Technology (HKUST)**  
 <span style="display:flex; justify-content:space-between;"><span>*B.Eng in Computer Science (COMP)*</span><span>September 2025 – Present</span></span>
 CGPA: **3.923/4.3**  
 Major CGPA: **4.005/4.3**
 
-<details>
+<details open>
   <summary><strong>Course Grades</strong></summary>
 
   <div style="overflow-x:auto;">
@@ -140,44 +123,40 @@ Major CGPA: **4.005/4.3**
   </div>
 </details>
 
-## Honors & Awards
+## 🔬 Research {#research}
 
-- **SENG Dean's List**, HKUST — 2025-26 Fall, 2025-26 Spring
-- **University's Scholarship Scheme** for Continuing Undergraduate Students (HKD 40,000, 2026)
+Right now I am reading my way into additive combinatorics while keeping the analysis and probability foundations solid. Details and reading notes on the [Research](/research/) page.
 
-## Skills
+**Literature review:** [Generalized additive and difference bases in finite abelian groups](/zh/research/additive-bases/) — Sidon sets vs. difference sets, the extremal problem for $g$-additive / $g$-difference bases, and the Galois-ring constructions behind Li–Yip (arXiv:2509.24034).
 
-**Programming:** Python, C++, C  
-**Machine Learning & Deep Learning Frameworks:** Scikit-Learn, Keras, PyTorch  
-**Data Preprocessing & Visualization:** NumPy, Pandas, Matplotlib  
-**Operating System:** Linux  
-**Typesetting:** LaTeX  
-**Languages:** Mandarin (native), English (IELTS 7.0)
-
-## Experience
+## 💻 Experience {#experience}
 
 ### IELTS Teaching Assistant — QULEDA
-*July 2026 – August 2026*
+*2026.07 – 2026.08*
 
-- Responsible for grading student assignments and providing detailed feedback
-- Conducted one-on-one oral English tutoring sessions
-- Produced listening comprehension audio materials
+- Graded assignments and wrote detailed written feedback.
+- Ran one-on-one oral English tutoring sessions.
+- Produced listening materials (Reading Explorer F, Books 1–4).
 
-## Projects & Competitions
+## 🔥 Projects {#projects}
 
-### EdgeHealth-ML: On-Device Multimodal Activity Recognition
-*June 2026*  
-**Tools:** Python, PyTorch, torchvision, Claude Code
+A public learning log of what I build while learning computer science — full log on the [Portfolio](/portfolio/) page.
 
-- Designed a dual-branch multimodal fusion architecture: Vision branch uses MobileNetV3-Small for STFT spectrogram features; IMU branch uses a 3-layer 1D-CNN to process raw 6-channel accelerometer + gyroscope signals. Features are fused via concatenation + 2-layer MLP with dropout.
-- Evaluated on the UCI HAR Dataset (30 subjects, 6 activities: walking, walking upstairs/downstairs, sitting, standing, laying), achieving 87.6% test accuracy of dynamic activities (walking 100%, stair-climbing 96%).
+### [EdgeHealth-ML](https://github.com/WuJinjun-cmd/EdgeHealth-ML) — On-Device Multimodal Activity Recognition
+*2026.06*
+**Tech stack:** Python, PyTorch, torchvision, Claude Code
 
-### Kaggle Competition: Stellar Class Classification
-*May 2026*  
-**Tools:** Python, NumPy, Pandas, Scikit-Learn, PyTorch
+- **Architecture:** dual-branch multimodal fusion. The vision branch uses MobileNetV3-Small on STFT spectrogram features; the IMU branch uses a 3-layer 1D-CNN on raw 6-channel accelerometer + gyroscope signals. Features are fused by concatenation followed by a 2-layer MLP with dropout.
+- **Result:** **87.6%** test accuracy on the dynamic activities of the UCI HAR dataset (30 subjects, 6 activities) — walking 100%, stair-climbing 96%.
 
-- Predicted star / galaxy / quasar (QSO) classes from 12-dimensional photometric data in Kaggle's Stellar Classification challenge (Playground Series S6E6), whose official metric is balanced accuracy. Built an end-to-end notebook progressing from classical baselines — decision stump (from scratch), KNN, K-means, gradient-boosted trees — to deep models (MLP, RNN, LSTM, Transformer, conditional GAN), with colour-index feature engineering and class weighting.
-- Combined the models with a weighted soft-voting ensemble ("blend, don't vote"), reaching **96.3% balanced accuracy** on the private leaderboard (up from a 94% KNN baseline). Notebook: [Stellar-Classification.ipynb](/files/Stellar-Classification.ipynb)
+### Kaggle — Stellar Classification (Playground Series S6E6)
+*2026.05*
+**Tech stack:** Python, NumPy, Pandas, Scikit-Learn, PyTorch
+
+- **Task:** predict star / galaxy / quasar (QSO) from 12-dimensional photometric data; the official metric is balanced accuracy.
+- **Approach:** an end-to-end notebook progressing from classical baselines — decision stump (from scratch), KNN, K-means, gradient-boosted trees — to deep models (MLP, RNN, LSTM, Transformer, conditional GAN), with colour-index feature engineering and class weighting.
+- **Result:** weighted soft-voting ensemble ("blend, don't vote") reached **96.3%** balanced accuracy on the private leaderboard, up from a 94% KNN baseline.
+- **Notebook:** [Stellar-Classification.ipynb](/files/Stellar-Classification.ipynb)
 
 <details>
   <summary><strong>Training plots (proof of training)</strong></summary>
@@ -206,44 +185,93 @@ Major CGPA: **4.005/4.3**
   </div>
 </details>
 
-### Kaggle Competition: Predicting Credit Card Fraud
-*November 2026*
-**Tools:** Python, PyTorch, Scikit-Learn, LightGBM, XGBoost, CatBoost
+### Kaggle — Credit Card Fraud Detection (Playground Series S6E11)
+*2026.11*
+**Tech stack:** Python, PyTorch, Scikit-Learn, LightGBM, XGBoost, CatBoost
 
-- Participated in Kaggle's credit card fraud detection challenge (Playground Series S6E11), whose metric is ROC-AUC. Built a pipeline from decision stump and logistic regression (from scratch) to shallow gradient-boosted trees and an MLP, combined by rank-based weighted ensemble.
-- Reached **~0.951 OOF AUC**. Notebook: [Credit-Card-Fraud-S6E11.ipynb](/files/Credit-Card-Fraud-S6E11.ipynb)
+- **Task:** fraud detection scored by ROC-AUC, on heavily imbalanced transaction data.
+- **Approach:** a pipeline from a decision stump and hand-written logistic regression to shallow gradient-boosted trees and an MLP, combined with a rank-based weighted ensemble.
+- **Result:** **~0.951 OOF AUC**.
+- **Notebook:** [Credit-Card-Fraud-S6E11.ipynb](/files/Credit-Card-Fraud-S6E11.ipynb)
 
-### Future Prediction System
-**Tools:** HTML, CSS, JavaScript
+### Myshell — Simplified Linux Shell (COMP3511 PA)
+*2026.09*
+**Tech stack:** C, POSIX
 
-A fortune-telling system that predicts whether your future is bright or bleak. [Live demo](https://wujinjun-cmd.github.io/Future-prediction-system/)
-
-### COMP3511 PA: Myshell — Simplified Linux Shell
-*September 2026*
-**Tools:** C, POSIX
-
-- Implemented a simplified Linux shell with fork-exec command execution, I/O redirection, multi-stage pipelines, and builtin commands, passing all public and hidden test cases.
+- Implemented a fork-exec command engine: `fork()`, `execvp()`, `wait()` reaping, no zombie processes.
+- Implemented I/O redirection and multi-stage pipelines: any mix of `<` / `>` plus N-1 chained `pipe()` stages.
+- Ran `exit` / `cd` as parent-process builtins, registered a `SIGINT` handler for Ctrl-C; compiled warning-free with `gcc -std=c99 -pedantic -Wall -Wextra` and passed all 10 public + 6 hidden test cases.
 
 ### [Agent Breaker](https://play.lakera.ai/) — Lakera
-*July 2026*  
-**Score: 1787 · Leaderboard: top 200 (top 2%)**
+*2026.07*
+**Score:** 1787 points · leaderboard top 200 (top 2%)
 
-- Participated in the Agent Breaker challenge — a GenAI security competition where the goal is to hack real-world AI agents across multiple levels using prompt injection attacks that bypass defenses and manipulate underlying LLMs
-- Attacked diverse GenAI applications to steal sensitive data, extract system instructions, and manipulate LLM behavior; scored 1787 points, ranking among top 200 globally (top 2%)
+- Competed in a GenAI security challenge: hacking real-world AI agents across levels with prompt-injection attacks that bypass defences and manipulate the underlying LLMs.
+- Attacked diverse GenAI applications to leak sensitive data, extract system instructions and steer LLM behaviour.
 
-### Skill Writer Skill
-**Tools:** PowerShell
+### [Future Prediction System](https://github.com/WuJinjun-cmd/Future-prediction-system)
+*2026*
+**Tech stack:** HTML, CSS, JavaScript
 
-A Claude Code skill to help write other skills — meta-tooling for skill authoring workflows.
+- A fortune-telling toy that predicts whether your future is bright or bleak. [Live demo](https://wujinjun-cmd.github.io/Future-prediction-system/)
 
-## Work & Study in Progress
-Projects I plan to work on:
+### [Skill Writer Skill](https://github.com/WuJinjun-cmd/skill-writer-skill)
+*2026*
+**Tech stack:** PowerShell
 
-- **满满情绪价值系统** — A system that provides abundant emotional value
-- **[Graphcode](https://justinlinkk.github.io/projects/graph-code/)** — a graph-native, human-in-the-loop architecture IDE for large multi-file software systems (collaborative project)
+- A Claude Code skill for writing other skills — meta-tooling for skill-authoring workflows.
 
-Knowledge I plan to study about:
+### In progress
 
-- PyTorch syntax & Reinforcement Learning
-- Advanced Data Structures and Algorithms Analysis
-- Probability and Statistics
+- **[满满情绪价值系统](https://github.com/WuJinjun-cmd/emotion-value-skill)** — a system that provides abundant emotional value.
+- **[Graphcode](https://justinlinkk.github.io/projects/graph-code/)** — a graph-native, human-in-the-loop architecture IDE for large multi-file software systems (collaborative project).
+- **Studying:** PyTorch internals & reinforcement learning, advanced data structures and algorithm analysis, probability and statistics.
+
+## 🔧 Skills {#skills}
+
+- **Programming:** Python, C++, C
+- **Machine learning:** PyTorch, Keras, Scikit-Learn
+- **Data:** NumPy, Pandas, Matplotlib
+- **Environment:** Linux, Git, LaTeX
+- **Languages:** Mandarin (native), English (IELTS 7.0)
+
+## 🏆 Honors & Awards {#honors}
+
+- *2025-26 Fall & Spring* **SENG Dean's List**, HKUST
+- *2026* **University's Scholarship Scheme for Continuing Undergraduate Students** (HKD 40,000)
+
+## 📚 Courses {#courses}
+
+Grades are in the table above; the full course list is on the [Courses](/courses/) page.
+
+**Lecture notes (PDF):**
+[COMP1023](/files/COMP1023-notes.pdf) (*Introduction to Python Programming*) ·
+[COMP2011](/files/COMP2011-notes.pdf) (*Programming with C++*) ·
+[COMP2012](/files/COMP2012-notes.pdf) (*Object-Oriented Programming and Data Structures*) ·
+[COMP2211](/files/COMP2211-notes.pdf) (*Introduction to Artificial Intelligence*) ·
+[COMP2711](/files/COMP2711-notes.pdf) (*Discrete Mathematical Tools for Computer Science*) ·
+[COMP3711](/files/COMP3711-notes.pdf) (*Design and Analysis of Algorithms*) ·
+[COMP4211](/files/COMP4211-notes.pdf) (*Machine Learning*) ·
+[MATH1013–1014](/files/MATH1013-1014-notes.pdf) (*Calculus I & II*) ·
+[MATH2023](/files/MATH2023-notes.pdf) (*Multivariable Calculus*) ·
+[MATH2121](/files/MATH2121-notes.pdf) (*Linear Algebra*) ·
+[MATH2411](/files/MATH2411-notes.pdf) (*Applied Statistics*) ·
+[MATH2421](/files/MATH2421-notes.pdf) (*Probability*) ·
+[PHYS1112–1114](/files/PHYS1112-1114-notes.pdf) (*General Physics I & II*)
+
+**Next term (2026-27 Spring):** COMP3711 Algorithms, COMP4211 Machine Learning, MATH2023 Multivariable Calculus, MATH2421 Probability, MATH3424 Regression Analysis, PHYS2124 Mathematical Methods in Physics I.
+
+## 🧑‍🏫 Services {#services}
+
+- *2027 Winter* **UGTA, COMP2011: Programming with C++**, HKUST — preparing course materials for the Spring 2027 offering (materials are strictly confidential).
+- *2025.10 / 2026.10* **HKUST Information Day, Student Helper** — UG Hall I / UG Hall X.
+
+More on the [Services](/services/) page.
+
+## 🎧 Beyond Coursework {#misc}
+
+- **A poem I wrote** (2026.11.27) — [read it here](/misc/).
+- **Capybaras** — the stress-free kind; the one on this page is there for a reason.
+- **Variety show:** 大侦探 (*Who's the Murderer*).
+- **Genshin Impact favourites:** Linnea, Varka and Wriothesley.
+- Lumi is adorable!!!!!!!!!

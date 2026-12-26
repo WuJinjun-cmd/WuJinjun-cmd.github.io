@@ -4,27 +4,27 @@ title: "Miscellaneous"
 author_profile: true
 ---
 
-<div style="display:flex; justify-content:flex-end; margin:-0.45rem 0 0.85rem; position:relative; z-index:3;"><a href="{{ '/zh/misc/' | relative_url }}" style="display:inline-block; border:1.5px solid var(--global-text-color,#333); border-radius:4px; padding:4px 12px; font-weight:bold; font-size:0.9em; color:inherit; text-decoration:none;">中</a></div>
+<div style="display:flex; justify-content:flex-end; margin:-0.45rem 0 0.85rem; position:relative; z-index:3;"><a href="{{ '/zh/misc/' | relative_url }}" style="display:inline-block; border:1.5px solid var(--global-text-color,#333); border-radius:4px; padding:4px 12px; font-weight:bold; font-size:0.9em; color:inherit; text-decoration:none;">中文</a></div>
 
-{% include cat-yarn.html %}
+## 📜 A Poem
 
-## Interactive 3D Model
+*Written 2026.11.27, in Chinese.*
 
-Move the gray cat through a maple grove by guiding the yarn ball. The cat avoids tree trunks and shrubbery while following the ball, and the scene lighting changes with the local time.
+<div style="font-style:italic; display:flex; flex-wrap:wrap; column-gap:3em; row-gap:1.5em; align-items:flex-start;">
+  <div>我的少年心气<br>已经腐烂在过去，<br>而如今的我<br>只是一具平庸的躯壳。</div>
+  <div>我试图探寻人活着的意义，<br>但唯独感受到<br>连续的不幸<br>与离散的幸福<br>交织着贯穿，<br>皆是我的煎熬。</div>
+</div>
 
-### Controls
+## 🐹 Capybara
 
-- Drag the yarn ball to place it on the ground or in the air.
-- Hold `Shift` while moving horizontally to adjust the yarn ball's Z depth.
-- Use the mouse wheel over the yarn ball for fine Z-depth adjustments.
-- On touch devices, drag the yarn ball with one finger and move a second finger horizontally to adjust Z depth.
-- Release the yarn ball in the air to let gravity bring it down.
-- Drag open space to orbit the 3D view, or use the camera buttons for preset views.
-- Place the yarn ball on any maple tree's canopy or branch to make the cat sleep beneath that tree.
-- Click `Reset yarn` to return the ball to its starting position.
+The stress-free animal. Unbothered by deadlines, unimpressed by rankings — a good reminder that not everything needs to be optimized.
 
-## Favorite Genshin Impact Characters
+## 📺 Variety Show
 
-- Linnea
-- Varka
-- Wriothesley
+**大侦探** (*Who's the Murderer*) — a Chinese murder-mystery variety show: scripted cases, hidden clues, and a lot of improvising.
+
+## 🎮 Genshin Impact
+
+Favourite characters: **Linnea**, **Varka** and **Wriothesley**.
+
+Lumi is adorable!!!!!!!!!

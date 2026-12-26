@@ -10,7 +10,7 @@ author_profile: true
   }
 </style>
 
-A public learning log from a naive Year 2 computer science student. My current research and study interests are discrete structures (probability theory, graph theory) and machine learning theory.
+The full index behind the homepage: repositories, one-line summaries, and the topics I have worked through.
 
 ## Projects
 
@@ -32,7 +32,7 @@ A C/POSIX shell with fork-exec engine, I/O redirection, and multi-stage pipeline
 ### [Agent Breaker](https://play.lakera.ai/) — Lakera
 GenAI security competition — prompt injection attacks to hack real-world AI agents, **1787 points · top 200 (top 2%)**.
 
-### Skill Writer Skill
+### [Skill Writer Skill](https://github.com/WuJinjun-cmd/skill-writer-skill)
 A Claude Code skill to help write other skills — meta-tooling for skill authoring workflows.
 
 ## Learning Log
@@ -112,31 +112,7 @@ A Claude Code skill to help write other skills — meta-tooling for skill author
 
 </details>
 
-## Skills
-
-- **Programming:** Python, C++, C
-- **Machine Learning & Deep Learning Frameworks:** Scikit-Learn, Keras, PyTorch
-- **Data Preprocessing & Visualization:** NumPy, Pandas, Matplotlib
-- **Operating System:** Linux
-- **Typesetting:** LaTeX
-- **Languages:** Mandarin (native), English (IELTS 7.0)
-
-## Honors & Awards
-
-- **SENG Dean's List**, HKUST — 2025-26 Fall, 2025-26 Spring
-- **University's Scholarship Scheme** for Continuing Undergraduate Students (HKD 40,000, 2026)
-
-## Notes
-
-Self-authored LaTeX course notes — see the [Courses](/courses/) page.
-
-## Personal
-
-<div style="font-style:italic; display:flex; flex-wrap:wrap; column-gap:3em; row-gap:1.5em; align-items:flex-start;">
-  <div>我的少年心气<br>已经腐烂在过去，<br>而如今的我<br>只是一具平庸的躯壳。</div>
-  <div>我试图探寻人活着的意义，<br>但唯独感受到<br>连续的不幸<br>与离散的幸福<br>交织着贯穿，<br>皆是我的煎熬。</div>
-</div>
-<div style="text-align:right; font-style:italic; margin-top:0.3em;">——2026.11.27</div>
+## Elsewhere
 
 - Claude Code skills: [schedule-skill](https://github.com/WuJinjun-cmd/schedule-skill), [skill-writer-skill](https://github.com/WuJinjun-cmd/skill-writer-skill), [emotion-value-skill](https://github.com/WuJinjun-cmd/emotion-value-skill)
 - Reference forks: [vit-pytorch](https://github.com/WuJinjun-cmd/vit-pytorch), [Pytorch-VAE-tutorial](https://github.com/WuJinjun-cmd/Pytorch-VAE-tutorial)
