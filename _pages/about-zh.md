@@ -241,20 +241,22 @@ GPA: **3.923/4.3**
 
 已出分课程的成绩见上方表格；完整课程清单见 [课程](/zh/courses/) 页面。
 
-**课程笔记（PDF）：**
-[COMP1023](/files/COMP1023-notes.pdf)（*Python 程序设计导论*）·
-[COMP2011](/files/COMP2011-notes.pdf)（*C++ 程序设计*）·
-[COMP2012](/files/COMP2012-notes.pdf)（*面向对象程序设计与数据结构*）·
-[COMP2211](/files/COMP2211-notes.pdf)（*人工智能导论*）·
-[COMP2711](/files/COMP2711-notes.pdf)（*离散数学*）·
-[COMP3711](/files/COMP3711-notes.pdf)（*算法设计与分析*）·
-[COMP4211](/files/COMP4211-notes.pdf)（*机器学习*）·
-[MATH1013–1014](/files/MATH1013-1014-notes.pdf)（*微积分 I & II*）·
-[MATH2023](/files/MATH2023-notes.pdf)（*多元微积分*）·
-[MATH2121](/files/MATH2121-notes.pdf)（*线性代数*）·
-[MATH2411](/files/MATH2411-notes.pdf)（*应用统计学*）·
-[MATH2421](/files/MATH2421-notes.pdf)（*概率论*）·
-[PHYS1112–1114](/files/PHYS1112-1114-notes.pdf)（*大学物理 I & II*）
+<p><strong>课程笔记（PDF）：</strong></p>
+<ul class="note-links">
+  <li><a href="/files/COMP1023-notes.pdf">COMP1023</a>（<em>Python 程序设计导论</em>）</li>
+  <li><a href="/files/COMP2011-notes.pdf">COMP2011</a>（<em>C++ 程序设计</em>）</li>
+  <li><a href="/files/COMP2012-notes.pdf">COMP2012</a>（<em>面向对象程序设计与数据结构</em>）</li>
+  <li><a href="/files/COMP2211-notes.pdf">COMP2211</a>（<em>人工智能导论</em>）</li>
+  <li><a href="/files/COMP2711-notes.pdf">COMP2711</a>（<em>离散数学</em>）</li>
+  <li><a href="/files/COMP3711-notes.pdf">COMP3711</a>（<em>算法设计与分析</em>）</li>
+  <li><a href="/files/COMP4211-notes.pdf">COMP4211</a>（<em>机器学习</em>）</li>
+  <li><a href="/files/MATH1013-1014-notes.pdf">MATH1013–1014</a>（<em>微积分 I &amp; II</em>）</li>
+  <li><a href="/files/MATH2023-notes.pdf">MATH2023</a>（<em>多元微积分</em>）</li>
+  <li><a href="/files/MATH2121-notes.pdf">MATH2121</a>（<em>线性代数</em>）</li>
+  <li><a href="/files/MATH2411-notes.pdf">MATH2411</a>（<em>应用统计学</em>）</li>
+  <li><a href="/files/MATH2421-notes.pdf">MATH2421</a>（<em>概率论</em>）</li>
+  <li><a href="/files/PHYS1112-1114-notes.pdf">PHYS1112–1114</a>（<em>大学物理 I &amp; II</em>）</li>
+</ul>
 
 **下学期（2026-27 春季）：** COMP3711 算法设计与分析、COMP4211 机器学习、MATH2023 多元微积分、MATH2421 概率论、MATH3424 回归分析、PHYS2124 物理数学方法 I。
 

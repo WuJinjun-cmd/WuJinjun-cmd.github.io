@@ -244,20 +244,22 @@ A public learning log of what I build while learning computer science — full l
 
 Grades are in the table above; the full course list is on the [Courses](/courses/) page.
 
-**Lecture notes (PDF):**
-[COMP1023](/files/COMP1023-notes.pdf) (*Introduction to Python Programming*) ·
-[COMP2011](/files/COMP2011-notes.pdf) (*Programming with C++*) ·
-[COMP2012](/files/COMP2012-notes.pdf) (*Object-Oriented Programming and Data Structures*) ·
-[COMP2211](/files/COMP2211-notes.pdf) (*Introduction to Artificial Intelligence*) ·
-[COMP2711](/files/COMP2711-notes.pdf) (*Discrete Mathematical Tools for Computer Science*) ·
-[COMP3711](/files/COMP3711-notes.pdf) (*Design and Analysis of Algorithms*) ·
-[COMP4211](/files/COMP4211-notes.pdf) (*Machine Learning*) ·
-[MATH1013–1014](/files/MATH1013-1014-notes.pdf) (*Calculus I & II*) ·
-[MATH2023](/files/MATH2023-notes.pdf) (*Multivariable Calculus*) ·
-[MATH2121](/files/MATH2121-notes.pdf) (*Linear Algebra*) ·
-[MATH2411](/files/MATH2411-notes.pdf) (*Applied Statistics*) ·
-[MATH2421](/files/MATH2421-notes.pdf) (*Probability*) ·
-[PHYS1112–1114](/files/PHYS1112-1114-notes.pdf) (*General Physics I & II*)
+<p><strong>Lecture notes (PDF):</strong></p>
+<ul class="note-links">
+  <li><a href="/files/COMP1023-notes.pdf">COMP1023</a> (<em>Introduction to Python Programming</em>)</li>
+  <li><a href="/files/COMP2011-notes.pdf">COMP2011</a> (<em>Programming with C++</em>)</li>
+  <li><a href="/files/COMP2012-notes.pdf">COMP2012</a> (<em>Object-Oriented Programming and Data Structures</em>)</li>
+  <li><a href="/files/COMP2211-notes.pdf">COMP2211</a> (<em>Introduction to Artificial Intelligence</em>)</li>
+  <li><a href="/files/COMP2711-notes.pdf">COMP2711</a> (<em>Discrete Mathematical Tools for Computer Science</em>)</li>
+  <li><a href="/files/COMP3711-notes.pdf">COMP3711</a> (<em>Design and Analysis of Algorithms</em>)</li>
+  <li><a href="/files/COMP4211-notes.pdf">COMP4211</a> (<em>Machine Learning</em>)</li>
+  <li><a href="/files/MATH1013-1014-notes.pdf">MATH1013–1014</a> (<em>Calculus I &amp; II</em>)</li>
+  <li><a href="/files/MATH2023-notes.pdf">MATH2023</a> (<em>Multivariable Calculus</em>)</li>
+  <li><a href="/files/MATH2121-notes.pdf">MATH2121</a> (<em>Linear Algebra</em>)</li>
+  <li><a href="/files/MATH2411-notes.pdf">MATH2411</a> (<em>Applied Statistics</em>)</li>
+  <li><a href="/files/MATH2421-notes.pdf">MATH2421</a> (<em>Probability</em>)</li>
+  <li><a href="/files/PHYS1112-1114-notes.pdf">PHYS1112–1114</a> (<em>General Physics I &amp; II</em>)</li>
+</ul>
 
 **Next term (2026-27 Spring):** COMP3711 Algorithms, COMP4211 Machine Learning, MATH2023 Multivariable Calculus, MATH2421 Probability, MATH3424 Regression Analysis, PHYS2124 Mathematical Methods in Physics I.
 

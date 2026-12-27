@@ -72,3 +72,17 @@ html {
   margin-top: 1.7em;
   margin-bottom: 0.25em;
 }
+
+/* Lecture-note links: two tidy columns instead of a ragged wrapped line */
+.note-links {
+  columns: 2 20em;
+  column-gap: 2.5em;
+  margin: 0.3em 0 1.2em;
+  padding: 0;
+  list-style: none;
+}
+
+.note-links li {
+  break-inside: avoid;
+  margin-bottom: 0.3em;
+}
