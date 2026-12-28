@@ -194,6 +194,37 @@ A public learning log of what I build while learning computer science — full l
 - **Result:** **~0.951 OOF AUC**.
 - **Notebook:** [Credit-Card-Fraud-S6E11.ipynb](/files/Credit-Card-Fraud-S6E11.ipynb)
 
+<details>
+  <summary><strong>Selected plots</strong></summary>
+  <div style="margin-top:0.6em; display:flex; flex-wrap:wrap; gap:12px; align-items:flex-start;">
+    <img src="/images/s6e11/01_eda_imbalance_amount_category.png" loading="lazy" alt="class imbalance, log-amount distribution, fraud rate by merchant category" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e11/03_single_feature_roc.png" loading="lazy" alt="single-feature ROC with the Youden operating point" style="width:min(430px,100%); border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e11/06_oof_roc_importance.png" loading="lazy" alt="out-of-fold ROC for the three GBDTs and LightGBM gain importance" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e11/08_ensemble_auc.png" loading="lazy" alt="single models versus rank blend, and the submission score distribution" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+  </div>
+</details>
+
+### Kaggle — Employee Attrition (Playground Series S6E12)
+*2026.12*
+**Tech stack:** Python, PyTorch, Scikit-Learn, LightGBM, XGBoost, CatBoost
+
+- **Task:** predict each employee's probability of leaving (`attrition`), scored by ROC-AUC — 699,689 training rows, 17.8% positives.
+- **Approach:** the same ladder as S6E11 — single-feature threshold rule → hand-written logistic regression → engineered interactions (`burnout − engagement`, satisfaction index, income-per-level, overtime × burnout) → shallow GBDTs → MLP → rank-average blend.
+- **Result:** **0.8364 OOF AUC**, and the interesting number is the ceiling: 0.7785 from one feature, 0.8309 from a linear model, so 0.8364 was close to the end of the road. In business terms, the top decile of the ranking holds a 62.3% attrition rate — 3.5× the 17.8% base rate and 35% of all leavers.
+- **Notebook:** [S6E12-Attrition.ipynb](/files/S6E12-Attrition.ipynb)
+
+<details>
+  <summary><strong>Selected plots</strong></summary>
+  <div style="margin-top:0.6em; display:flex; flex-wrap:wrap; gap:12px; align-items:flex-start;">
+    <img src="/images/s6e12/01_eda_target_workmode_department.png" loading="lazy" alt="attrition rate, work mode and department breakdown" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e12/04_single_feature_auc.png" loading="lazy" alt="single-feature AUC ranking and the strongest feature's ROC with Youden point" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e12/06_interaction_heatmap.png" loading="lazy" alt="burnout by engagement attrition surface and the correlation matrix" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e12/07_gbdt_diagnostics.png" loading="lazy" alt="out-of-fold ROC, validation learning curve and LightGBM gain importance" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e12/09_ensemble_auc.png" loading="lazy" alt="single models versus rank blend on OOF AUC" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e12/10_decile_lift.png" loading="lazy" alt="decile lift chart: 62.3% attrition in the top decile" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+  </div>
+</details>
+
 ### Myshell — Simplified Linux Shell (COMP3511 PA)
 *2026.09*
 **Tech stack:** C, POSIX

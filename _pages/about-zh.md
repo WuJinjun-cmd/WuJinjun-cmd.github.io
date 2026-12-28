@@ -191,6 +191,37 @@ GPA: **3.923/4.3**
 - **结果：** **~0.951 OOF AUC**。
 - **Notebook：** [Credit-Card-Fraud-S6E11.ipynb](/files/Credit-Card-Fraud-S6E11.ipynb)
 
+<details>
+  <summary><strong>部分图表</strong></summary>
+  <div style="margin-top:0.6em; display:flex; flex-wrap:wrap; gap:12px; align-items:flex-start;">
+    <img src="/images/s6e11/01_eda_imbalance_amount_category.png" loading="lazy" alt="类别不平衡、金额对数分布、各商户类别的欺诈率" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e11/03_single_feature_roc.png" loading="lazy" alt="单特征 ROC 与 Youden 最优点" style="width:min(430px,100%); border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e11/06_oof_roc_importance.png" loading="lazy" alt="三个 GBDT 的折外 ROC 与 LightGBM 的增益重要性" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e11/08_ensemble_auc.png" loading="lazy" alt="单模型与秩融合的 OOF AUC 对比，以及提交分数分布" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+  </div>
+</details>
+
+### Kaggle 员工离职预测（Playground Series S6E12）
+*2026年12月*
+**技术栈：** Python, PyTorch, Scikit-Learn, LightGBM, XGBoost, CatBoost
+
+- **任务：** 预测每名员工的离职概率（`attrition`），以 ROC-AUC 评分——训练集 699,689 行，正样本占 17.8%。
+- **做法：** 与 S6E11 同一套爬坡路线：单特征阈值规则 → 手写逻辑回归 → 手工交互项（`burnout − engagement`、满意度指数、同级薪酬、加班×倦怠）→ 浅层 GBDT → MLP → 秩平均融合。
+- **结果：** **0.8364 OOF AUC**；真正有意思的是天花板：单特征 0.7785、线性模型 0.8309，所以 0.8364 已接近终点。换成业务语言，排序最高的一档离职率 62.3%——是 17.8% 基线的 3.5 倍，覆盖全部离职者的 35%。
+- **Notebook：** [S6E12-Attrition.ipynb](/files/S6E12-Attrition.ipynb)
+
+<details>
+  <summary><strong>部分图表</strong></summary>
+  <div style="margin-top:0.6em; display:flex; flex-wrap:wrap; gap:12px; align-items:flex-start;">
+    <img src="/images/s6e12/01_eda_target_workmode_department.png" loading="lazy" alt="离职率、办公模式与部门分布" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e12/04_single_feature_auc.png" loading="lazy" alt="单特征 AUC 排行榜与最强特征的 ROC 及 Youden 点" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e12/06_interaction_heatmap.png" loading="lazy" alt="倦怠×投入的离职率热力图与相关系数矩阵" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e12/07_gbdt_diagnostics.png" loading="lazy" alt="折外 ROC、验证学习曲线与 LightGBM 增益重要性" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e12/09_ensemble_auc.png" loading="lazy" alt="单模型与秩融合的 OOF AUC 对比" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+    <img src="/images/s6e12/10_decile_lift.png" loading="lazy" alt="十分位提升图：最高一档离职率 62.3%" style="width:100%; border:1px solid var(--global-border-color); border-radius:4px;">
+  </div>
+</details>
+
 ### Myshell — 简化版 Linux Shell（COMP3511 编程作业）
 *2026年9月*
 **技术栈：** C, POSIX

@@ -23,6 +23,9 @@ author_profile: true
 ### [Predicting Credit Card Fraud — Kaggle S6E11](/files/Credit-Card-Fraud-S6E11.ipynb)
 信用卡欺诈检测（ROC-AUC）—— 从决策桩、手写逻辑回归到浅层梯度提升树（LightGBM / XGBoost / CatBoost）和 MLP（PyTorch），再用秩加权集成，**~0.951 OOF AUC**。
 
+### [员工离职预测 — Kaggle S6E12](/files/S6E12-Attrition.ipynb)
+员工离职预测（ROC-AUC）—— 单特征规则 → 手写逻辑回归 → 交互特征 → 浅层 GBDT → MLP → 秩融合，**0.8364 OOF AUC**。
+
 ### [Future Prediction System](https://github.com/WuJinjun-cmd/Future-prediction-system)
 一个算命小玩具 · [在线演示](https://wujinjun-cmd.github.io/Future-prediction-system/)
 

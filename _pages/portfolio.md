@@ -23,6 +23,9 @@ Galaxy / star / quasar classification — from classical baselines (decision stu
 ### [Predicting Credit Card Fraud — Kaggle S6E11](/files/Credit-Card-Fraud-S6E11.ipynb)
 Credit card fraud detection (ROC-AUC) — from decision stump and logistic regression (from scratch) to shallow gradient-boosted trees (LightGBM / XGBoost / CatBoost) and an MLP (PyTorch), combined by rank-based weighted ensemble, **~0.951 OOF AUC**.
 
+### [Employee Attrition — Kaggle S6E12](/files/S6E12-Attrition.ipynb)
+Employee attrition prediction (ROC-AUC) — single-feature rule → hand-written logistic regression → engineered interactions → shallow GBDTs → MLP → rank blend, **0.8364 OOF AUC**.
+
 ### [Future Prediction System](https://github.com/WuJinjun-cmd/Future-prediction-system)
 A fortune-telling toy · [Live demo](https://wujinjun-cmd.github.io/Future-prediction-system/)
 
