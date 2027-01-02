@@ -129,15 +129,6 @@ Right now I am reading my way into additive combinatorics while keeping the anal
 
 **Literature review:** [Generalized additive and difference bases in finite abelian groups](/zh/research/additive-bases/) — Sidon sets vs. difference sets, the extremal problem for $g$-additive / $g$-difference bases, and the Galois-ring constructions behind Li–Yip (arXiv:2509.24034).
 
-## 💻 Experience {#experience}
-
-### IELTS Teaching Assistant — QULEDA
-*2026.07 – 2026.08*
-
-- Graded assignments and wrote detailed written feedback.
-- Ran one-on-one oral English tutoring sessions.
-- Produced listening materials (Reading Explorer F, Books 1–4).
-
 ## 🔥 Projects {#projects}
 
 A public learning log of what I build while learning computer science — full log on the [Portfolio](/portfolio/) page.

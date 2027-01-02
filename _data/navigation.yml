@@ -2,6 +2,7 @@
 #
 # The homepage is one continuous page, so most header links jump to its sections.
 # Changing the order here will adjust the order of the links in the header.
+# Keep this list in the same order as the sections in _pages/about.md.
 
 main:
   - title: "Education"
@@ -15,6 +16,14 @@ main:
   - title: "Projects"
     title_zh: "项目"
     url: /#projects
+
+  - title: "Skills"
+    title_zh: "技能"
+    url: /#skills
+
+  - title: "Honors"
+    title_zh: "荣誉"
+    url: /#honors
 
   - title: "Courses"
     title_zh: "课程"
